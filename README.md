@@ -39,47 +39,6 @@ The code is organized around the five main manuscript figures. Each Figure has o
 
 The [panel index](panel_index.tsv) lists all 42 panel files. The [manifest](manifest.json) records the corresponding original scripts, input locations, file checksums, dependencies, and expected outputs. Filenames, comments, documentation, and command-line messages are in English. Original worksheet and source-file identifiers are retained where required to read the data correctly.
 
-## Getting started
-
-Run the following commands from the directory containing `run_panel.py`.
-
-### 1. Prepare the environment
-
-The validated environment used **Python 3.12.14** and **R 4.4.1**. These are tested versions, not a claim of compatibility with every other version.
-
-| Component | Requirements |
-|---|---|
-| Python | Packages used across panels include `numpy`, `openpyxl`, and `reportlab` |
-| R | Panel-specific packages include `ggplot2`, `dplyr`, `tidyr`, `patchwork`, `vegan`, `lme4`, `readxl`, `DESeq2`, and `rhdf5`; see the manifest for the full list |
-| Hst5 chemical structure, panel 3e | Python package `rdkit` |
-| Workflow schematic, panel 3a | Node.js and the `sharp` package |
-| Vector schematics | Some scripts use macOS Arial font files at their original system paths |
-
-Install the dependencies required by the selected panel in your preferred environment. `Rscript` and, where needed, `node` should be available on `PATH`; alternative executable paths can be supplied with `--rscript` and `--node`. Dependencies are checked but are not installed automatically.
-
-### 2. Locate the source data
-
-The workflow reads inputs from the original project. A standalone copy of the panel code is **not a complete input dataset**. Provide the project containing the source files registered in `manifest.json`.
-
-Replace `/path/to/source-project` below with that project directory. When the code remains in its original manuscript-directory layout, the runner defaults to the project root two levels above this directory.
-
-### 3. Select and run a panel
-
-```sh
-# List panel identifiers and source availability.
-python3 run_panel.py --list
-
-# Check the inputs, syntax, and dependencies for panel 5e.
-python3 run_panel.py --check 5e --project-root "/path/to/source-project"
-
-# Generate the IL1B panel for wild-type and porU-deficient bacteria.
-python3 run_panel.py --run 5e --project-root "/path/to/source-project"
-```
-
-Replace `5e` with another panel identifier, such as `1b`, `3i`, or `4c`. Use `python3 run_panel.py --help` to inspect all options. A full availability check is available through `--check` without a panel identifier; it also reports entries whose sources are missing.
-
-Use the runner rather than executing panel files directly from a Figure directory. It prepares the relative paths and shared helpers expected by each script.
-
 ## Outputs
 
 Each execution creates a new run directory:
