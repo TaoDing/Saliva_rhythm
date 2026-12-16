@@ -6,6 +6,12 @@ Panel-level analysis and plotting code for a study of daily variation in the hum
 
 **Associated manuscript:** *Daily dynamics of the human oral microbiome are linked to histatin 5-mediated regulation of bacterial growth and virulence.*
 
+## Mechanistic overview
+
+![Working model linking daily salivary ecology, the Hst5–PorU interaction, bacterial growth support, and reduced virulence-associated outputs.](assets/saliva_hst5_poru_mechanism.png)
+
+Hst5 supports bacterial growth under nutrient limitation while reducing virulence-associated outputs. The schematic distinguishes observed responses from proposed nutrient use and cargo competition; direct cleavage of Hst5 by PorU remains unresolved. Inflammatory effects are partly PorU-independent.
+
 ## Research overview
 
 The study combines longitudinal salivary microbiome profiling with experiments investigating the host-derived peptide Hst5. Community analyses include 16S rRNA gene sequencing, bacterial-load qPCR, shotgun metagenomics, and metabolic profiling. Experimental analyses examine Hst5 degradation, bacterial growth and biofilm formation, transcriptomic responses, extracellular proteolysis, host inflammatory responses, and Hst5–PorU binding.
@@ -54,18 +60,3 @@ outputs/<timestamp>_<panel>_<run-id>/
 Available formats depend on the panel and include PDF, SVG, PNG, and original image assets. Some analyses also generate tables, statistical results, or supporting diagnostics inside the workspace. Panels containing multiple charts, such as the SPR panel, can produce more than one asset.
 
 Execution operates on copied inputs and leaves the original analysis directories unchanged.
-
-## Code and data coverage
-
-The 42 panel files have different levels of source availability:
-
-| Coverage | Panels | Meaning |
-|---|---|---|
-| Located plotting code | 26 | Code has been located and organized; manuscript-specific layout or parameter differences may remain |
-| Related plotting version | 3: 2c, 4e, 4h | Available code does not fully match the final manuscript panel |
-| Original image export | 1: 3h | Exports available gel images without altering pixels or reconstructing the final montage |
-| Missing-source notice | 12 | Explicit notice files identify unavailable plotting code or original images; they do not generate substitute results |
-
-For panel 2c, the available LEfSe selection differs from the final displayed subset. Panel 4e's located heat-map code draws 24 genes, whereas the manuscript displays 17. Panel 4h provides related molecular-image assembly code rather than the complete manuscript schematic.
-
-Some retained analysis settings also differ from manuscript legends, including PCoA ellipse levels, differential-expression thresholds, and error-bar definitions. Panel-specific details are recorded in `panel_index.tsv` and `manifest.json`. Final Illustrator assembly is not reproduced automatically.
