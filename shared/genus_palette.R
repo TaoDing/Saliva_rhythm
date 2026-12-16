@@ -1,0 +1,25 @@
+# Original genus palette, extracted without executing the 16S analysis.
+reference_genus_colors <- c(
+  "Actinomyces" = "#82D67C",
+  "Rothia" = "#00A65A",
+  "Capnocytophaga" = "#FFF3A1",
+  "Porphyromonas" = "#FFC766",
+  "Prevotella" = "#FF9700",
+  "Prevotella 7" = "#E64A00",
+  "Campylobacter" = "#8299C2",
+  "[Eubacterium] nodatum group" = "#D4A6D6",
+  "Gemella" = "#C77DC7",
+  "Granulicatella" = "#E449A8",
+  "Oribacterium" = "#F0008A",
+  "Peptostreptococcus" = "#D0006F",
+  "Streptococcus" = "#B5004B",
+  "Veillonella" = "#790018",
+  "Fusobacterium" = "#4CC3B0",
+  "Leptotrichia" = "#00A875",
+  "SR1 bacterium oral taxon 875" = "#F3B500",
+  "Lautropia" = "#F05A10",
+  "Neisseria" = "#B73800",
+  "Treponema 2" = "#666666",
+  "Atopobium" = "#47B96F",
+  "Lachnoanaerobaculum" = "#91003F"
+)

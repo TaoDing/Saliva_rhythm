@@ -1,0 +1,1119 @@
+{
+  "edition": 2,
+  "python": "python3",
+  "python_version": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "r": {
+    "available": true,
+    "syntax": {
+      "Figure1/panel_1b.R": "OK",
+      "Figure1/panel_1c.R": "OK",
+      "Figure1/panel_1d.R": "OK",
+      "Figure1/panel_1e.R": "OK",
+      "Figure1/panel_1f.R": "OK",
+      "Figure1/panel_1g.R": "OK",
+      "shared/genus_palette.R": "OK",
+      "shared/cluster_profiles.R": "OK",
+      "Figure2/panel_2b.R": "OK",
+      "Figure2/panel_2c.R": "OK",
+      "shared/biofilm_reference_values.R": "OK",
+      "Figure4/panel_4b.R": "OK",
+      "Figure4/panel_4c.R": "OK",
+      "Figure4/panel_4d.R": "OK",
+      "Figure4/panel_4e.R": "OK",
+      "Figure4/panel_4f.R": "OK",
+      "Figure4/panel_4g.R": "OK",
+      "Figure4/panel_4i.R": "OK",
+      "Figure5/panel_5b.R": "OK",
+      "Figure5/panel_5c.R": "OK",
+      "Figure5/panel_5d.R": "OK",
+      "Figure5/panel_5e.R": "OK",
+      "Figure5/panel_5f.R": "OK"
+    },
+    "packages": {
+      "DESeq2": "1.44.0",
+      "FactoMineR": "2.11",
+      "Matrix": "1.7.1",
+      "MetaCycle": "1.2.1",
+      "cluster": "2.1.6",
+      "dplyr": "1.1.4",
+      "ggplot2": "3.5.1",
+      "ggrepel": "0.9.6",
+      "ggtext": "0.1.2",
+      "grDevices": "4.4.1",
+      "grid": "4.4.1",
+      "jsonlite": "1.8.9",
+      "lme4": "1.1.35.5",
+      "lmerTest": "3.2.0",
+      "patchwork": "1.3.0",
+      "png": "0.1.8",
+      "readr": "2.1.5",
+      "readxl": "1.4.3",
+      "rhdf5": "2.48.0",
+      "rvest": "1.0.4",
+      "scales": "1.3.0",
+      "stringr": "1.5.1",
+      "tidyr": "1.3.1",
+      "tidyverse": "2.0.0",
+      "tools": "4.4.1",
+      "tseries": "0.10.58",
+      "vegan": "2.6.8",
+      "xml2": "1.3.6"
+    },
+    "returncode": 0,
+    "stderr": "Registered S3 method overwritten by 'quantmod':\n  method            from\n  as.zoo.data.frame zoo",
+    "version": "4.4.1"
+  },
+  "node": "node",
+  "syntax": {
+    "Figure1/panel_1a.py": "OK",
+    "shared/overview_primitives.py": "OK",
+    "Figure1/panel_1b.R": "OK",
+    "Figure1/panel_1c.R": "OK",
+    "Figure1/panel_1d.R": "OK",
+    "Figure1/panel_1e.R": "OK",
+    "Figure1/panel_1f.R": "OK",
+    "Figure1/panel_1g.R": "OK",
+    "shared/genus_palette.R": "OK",
+    "Figure2/panel_2a.py": "OK",
+    "shared/cluster_profiles.R": "OK",
+    "Figure2/panel_2b.R": "OK",
+    "Figure2/panel_2c.R": "OK",
+    "Figure2/panel_2d.py": "OK",
+    "Figure2/panel_2e.py": "OK",
+    "Figure2/panel_2f.py": "OK",
+    "Figure2/panel_2g.py": "OK",
+    "Figure2/panel_2h.py": "OK",
+    "Figure2/panel_2i.py": "OK",
+    "Figure3/panel_3a.js": "OK",
+    "Figure3/panel_3b.py": "OK",
+    "Figure3/panel_3c.py": "OK",
+    "Figure3/panel_3d.py": "OK",
+    "Figure3/panel_3e.py": "OK",
+    "Figure3/panel_3f.py": "OK",
+    "Figure3/panel_3g.py": "OK",
+    "Figure3/panel_3h.py": "OK",
+    "Figure3/panel_3i.py": "OK",
+    "Figure3/panel_3j.py": "OK",
+    "shared/biofilm_reference_values.R": "OK",
+    "Figure3/panel_3k.py": "OK",
+    "Figure4/panel_4a.py": "OK",
+    "Figure4/panel_4b.R": "OK",
+    "Figure4/panel_4c.R": "OK",
+    "Figure4/panel_4d.R": "OK",
+    "Figure4/panel_4e.R": "OK",
+    "Figure4/panel_4f.R": "OK",
+    "Figure4/panel_4g.R": "OK",
+    "Figure4/panel_4h.py": "OK",
+    "Figure4/panel_4i.R": "OK",
+    "Figure5/panel_5a.py": "OK",
+    "Figure5/panel_5b.R": "OK",
+    "Figure5/panel_5c.R": "OK",
+    "Figure5/panel_5d.R": "OK",
+    "Figure5/panel_5e.R": "OK",
+    "Figure5/panel_5f.R": "OK"
+  },
+  "panels": [
+    {
+      "panel": "1a",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "PASSED",
+      "note": "The overview is an editable schematic. Final arrangement in the manuscript was completed in Illustrator.",
+      "run_record": "outputs/20261216_114342_1a_pd_kxzhl/run_record.json"
+    },
+    {
+      "panel": "1b",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "NOT_RUN",
+      "note": "The located script uses 68% ellipses; the manuscript legend states 90%. The archived analysis setting is retained."
+    },
+    {
+      "panel": "1c",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "NOT_RUN",
+      "note": "The original Day1-Day6 analysis also computes supporting diversity and ordination results. Only the genus-composition panel is collected as the deliverable."
+    },
+    {
+      "panel": "1d",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "PASSED",
+      "note": "Uses the refined smoothing mode. Shared calculations for both metrics retain the original bootstrap random-number order; this file exports Shannon diversity only.",
+      "run_record": "outputs/20261216_114343_1d_0lorkuax/run_record.json"
+    },
+    {
+      "panel": "1e",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "PASSED",
+      "note": "Uses the refined smoothing mode. Shared calculations for both metrics retain the original bootstrap random-number order; this file exports bacterial load only.",
+      "run_record": "outputs/20261216_114343_1e_osw_dayy/run_record.json"
+    },
+    {
+      "panel": "1f",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "NOT_RUN",
+      "note": "Uses the updated metagenomic table and the original Cosinor settings. JTK remains a supporting calculation; only the Cosinor panel is collected."
+    },
+    {
+      "panel": "1g",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "PASSED",
+      "note": "Uses saved rhythmicity results and the original genus palette. Error bars are SE.",
+      "run_record": "outputs/20261216_114342_1g_3u70lqsh/run_record.json"
+    },
+    {
+      "panel": "2a",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "PASSED",
+      "note": "R computes clustering and Python draws the panel. The main figure is exported as a single-page PDF; the diagnostic scene is not included in that PDF.",
+      "run_record": "outputs/20261216_114343_2a_pknn3ios/run_record.json"
+    },
+    {
+      "panel": "2b",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "NOT_RUN",
+      "note": "Uses the saved seven-time-point PCoA to align axis orientation. Code uses 68% ellipses; the legend states 90%."
+    },
+    {
+      "panel": "2c",
+      "source_status": "related_version",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "NOT_RUN",
+      "note": "Related version only: the available LEfSe result selects 30 taxa, whereas the manuscript displays approximately 13. The final selection code was not located."
+    },
+    {
+      "panel": "2d",
+      "source_status": "data_available_code_missing",
+      "preflight_ready": false,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "NOT_RUN",
+      "note": "Sample-level abundance data are available, but the final density-plot code and smoothing parameters were not located."
+    },
+    {
+      "panel": "2e",
+      "source_status": "source_missing",
+      "preflight_ready": false,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "NOT_RUN",
+      "note": "The final pathway box-plot code and pathway abundance input were not located. Historical MetaCyc snippets do not establish the final source."
+    },
+    {
+      "panel": "2f",
+      "source_status": "source_missing",
+      "preflight_ready": false,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "NOT_RUN",
+      "note": "The final pathway heat-map code, pathway-by-sample matrix and sample order were not located."
+    },
+    {
+      "panel": "2g",
+      "source_status": "source_missing",
+      "preflight_ready": false,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "NOT_RUN",
+      "note": "The amino-acid peak-intensity table and final plotting code were not located."
+    },
+    {
+      "panel": "2h",
+      "source_status": "source_missing",
+      "preflight_ready": false,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "NOT_RUN",
+      "note": "The final phylogenetic tree, gene-presence matrix and plotting code were not located."
+    },
+    {
+      "panel": "2i",
+      "source_status": "source_missing",
+      "preflight_ready": false,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "NOT_RUN",
+      "note": "The single-carbon-source OD600 time series and plotting code were not located."
+    },
+    {
+      "panel": "3a",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "PASSED",
+      "note": "Editable workflow schematic. Uses Node.js and sharp.",
+      "run_record": "outputs/20261216_114343_3a_2qg9q9ea/run_record.json"
+    },
+    {
+      "panel": "3b",
+      "source_status": "source_missing",
+      "preflight_ready": false,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "NOT_RUN",
+      "note": "The peptidase-diversity table, metric definition and plotting code were not located."
+    },
+    {
+      "panel": "3c",
+      "source_status": "source_missing",
+      "preflight_ready": false,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "NOT_RUN",
+      "note": "The peptidase-family differential-abundance results and plotting code were not located."
+    },
+    {
+      "panel": "3d",
+      "source_status": "source_missing",
+      "preflight_ready": false,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "NOT_RUN",
+      "note": "The final eHOMD-MEROPS annotation summary and plotting code were not located."
+    },
+    {
+      "panel": "3e",
+      "source_status": "plotting_code",
+      "preflight_ready": false,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [
+        "Python:rdkit"
+      ],
+      "code_errors": {},
+      "execution_status": "NOT_RUN",
+      "note": "Constructs the Hst5 chemical structure and sequence. Requires RDKit."
+    },
+    {
+      "panel": "3f",
+      "source_status": "source_missing",
+      "preflight_ready": false,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "NOT_RUN",
+      "note": "The intact-Hst5 quantification table and plotting code were not located."
+    },
+    {
+      "panel": "3g",
+      "source_status": "source_missing",
+      "preflight_ready": false,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "NOT_RUN",
+      "note": "The peptide-fragment peak table, feature-to-peptide mapping and plotting code were not located."
+    },
+    {
+      "panel": "3h",
+      "source_status": "original_image_assets",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "PASSED",
+      "note": "Asset-only export: copies the five available original gel TIFF files without cropping or modifying pixels. The final gel montage/cropping instructions were not located.",
+      "run_record": "outputs/20261216_114344_3h_u8dymeqt/run_record.json"
+    },
+    {
+      "panel": "3i",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "PASSED",
+      "note": "Uses mean +/- SEM and does not add significance tests. The manuscript legend states SD. Original repeat definitions and species-specific endpoints are retained.",
+      "run_record": "outputs/20261216_114344_3i_q7ykftlf/run_record.json"
+    },
+    {
+      "panel": "3j",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "PASSED",
+      "note": "Averages four wells within each run, then summarizes four runs using SEM. Historical count vectors are retained only for the original numerical cross-check.",
+      "run_record": "outputs/20261216_114345_3j_cigfmlb0/run_record.json"
+    },
+    {
+      "panel": "3k",
+      "source_status": "original_images_missing",
+      "preflight_ready": false,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "NOT_RUN",
+      "note": "The assembled manuscript contains the representative biofilm photographs, but separate original photographs and assembly code were not located."
+    },
+    {
+      "panel": "4a",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "NOT_RUN",
+      "note": "Editable experimental-design schematic. No numerical assay results are generated."
+    },
+    {
+      "panel": "4b",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "PASSED",
+      "note": "PCA uses the original scaled raw-count convention and 90% t ellipses. Differential-expression calculations are excluded from this panel file.",
+      "run_record": "outputs/20261216_114433_4b_3hhc8tk4/run_record.json"
+    },
+    {
+      "panel": "4c",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "PASSED",
+      "note": "The source uses adjusted P < 0.01 and abs(log2FC) > 0.25, unlike the manuscript legend. These settings are retained. PCA code is excluded from this panel file.",
+      "run_record": "outputs/20261216_114435_4c_wf5p70tf/run_record.json"
+    },
+    {
+      "panel": "4d",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "PASSED",
+      "note": "Replots the 13 historical enrichment terms saved in the notebook. This is not a rerun of the newer enrichment analysis.",
+      "run_record": "outputs/20261216_114433_4d_go0rx1_d/run_record.json"
+    },
+    {
+      "panel": "4e",
+      "source_status": "related_version",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "PASSED",
+      "note": "Related version only: the located code draws 24 genes; the manuscript displays 17. Final row-selection/layout code was not located.",
+      "run_record": "outputs/20261216_114435_4e__fd8kjax/run_record.json"
+    },
+    {
+      "panel": "4f",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "NOT_RUN",
+      "note": "Both assays belong to panel 4f. Values are encoded in the source script: raw fluorescence and raw ELISA OD450. The latter is an ELISA signal, not catalytic activity."
+    },
+    {
+      "panel": "4g",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "NOT_RUN",
+      "note": "Uses the recorded Fc column for WT exposure. No Ct normalization is recalculated."
+    },
+    {
+      "panel": "4h",
+      "source_status": "related_version",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "NOT_RUN",
+      "note": "Related version only: assembles existing molecular renderings and docking-audit information. It does not rerun docking or recreate the upper T9SS/PorU cartoon."
+    },
+    {
+      "panel": "4i",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "PASSED",
+      "note": "Both the sensorgram and dose-response plots belong to panel 4i. The obsolete Windows working-directory command is removed; fit parameters are unchanged.",
+      "run_record": "outputs/20261216_114347_4i_67g8si73/run_record.json"
+    },
+    {
+      "panel": "5a",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "PASSED",
+      "note": "Editable experimental schematic. Generated documentation is in English.",
+      "run_record": "outputs/20261216_114349_5a_icewn8ff/run_record.json"
+    },
+    {
+      "panel": "5b",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "PASSED",
+      "note": "Single-image gel densitometry for each strain. No biological replicate error bars or statistical tests are added. ROI geometry and normalization are unchanged.",
+      "run_record": "outputs/20261216_114349_5b_yow5pgam/run_record.json"
+    },
+    {
+      "panel": "5c",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "PASSED",
+      "note": "Independent CFU panel extracted from the former c-g script. Uses the same three experimental blocks, SD and within-genotype Welch tests.",
+      "run_record": "outputs/20261216_114351_5c_bk77t6mu/run_record.json"
+    },
+    {
+      "panel": "5d",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "PASSED",
+      "note": "Combines the former WT panel d and mutant panel e into the current panel 5d. Uses the original RFU/normalizer values and SD; the RFU/mg unit remains unverified.",
+      "run_record": "outputs/20261216_114540_5d_2aag7fzp/run_record.json"
+    },
+    {
+      "panel": "5e",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "PASSED",
+      "note": "IL1B-only panel extracted from the former panel f. Current label is e. Original Fc values, Welch tests and +/-2 SD error bars are retained; the legend states SD.",
+      "run_record": "outputs/20261216_114351_5e_jkkwgt01/run_record.json"
+    },
+    {
+      "panel": "5f",
+      "source_status": "plotting_code",
+      "preflight_ready": true,
+      "missing_inputs": [],
+      "changed_inputs": [],
+      "missing_dependencies": [],
+      "code_errors": {},
+      "execution_status": "PASSED",
+      "note": "TNFA-only panel extracted from the former panel g. Current label is f. Original Fc values, Welch tests and +/-2 SD error bars are retained; the legend states SD.",
+      "run_record": "outputs/20261216_114351_5f_x8_zwen0/run_record.json"
+    }
+  ],
+  "code_matches_edition_baseline": {
+    "Figure1/panel_1a.py": true,
+    "shared/overview_primitives.py": true,
+    "Figure1/panel_1b.R": true,
+    "Figure1/panel_1c.R": true,
+    "Figure1/panel_1d.R": true,
+    "Figure1/panel_1e.R": true,
+    "Figure1/panel_1f.R": true,
+    "Figure1/panel_1g.R": true,
+    "shared/genus_palette.R": true,
+    "Figure2/panel_2a.py": true,
+    "shared/cluster_profiles.R": true,
+    "Figure2/panel_2b.R": true,
+    "Figure2/panel_2c.R": true,
+    "Figure2/panel_2d.py": false,
+    "Figure2/panel_2e.py": false,
+    "Figure2/panel_2f.py": false,
+    "Figure2/panel_2g.py": false,
+    "Figure2/panel_2h.py": false,
+    "Figure2/panel_2i.py": false,
+    "Figure3/panel_3a.js": true,
+    "Figure3/panel_3b.py": false,
+    "Figure3/panel_3c.py": false,
+    "Figure3/panel_3d.py": false,
+    "Figure3/panel_3e.py": true,
+    "Figure3/panel_3f.py": false,
+    "Figure3/panel_3g.py": false,
+    "Figure3/panel_3h.py": true,
+    "Figure3/panel_3i.py": true,
+    "Figure3/panel_3j.py": true,
+    "shared/biofilm_reference_values.R": true,
+    "Figure3/panel_3k.py": false,
+    "Figure4/panel_4a.py": true,
+    "Figure4/panel_4b.R": true,
+    "Figure4/panel_4c.R": true,
+    "Figure4/panel_4d.R": true,
+    "Figure4/panel_4e.R": true,
+    "Figure4/panel_4f.R": true,
+    "Figure4/panel_4g.R": true,
+    "Figure4/panel_4h.py": true,
+    "Figure4/panel_4i.R": true,
+    "Figure5/panel_5a.py": true,
+    "Figure5/panel_5b.R": true,
+    "Figure5/panel_5c.R": true,
+    "Figure5/panel_5d.R": true,
+    "Figure5/panel_5e.R": true,
+    "Figure5/panel_5f.R": true
+  },
+  "scope": "46 source files passed syntax checks. Twenty selected panel entries executed successfully. Twenty-eight numerical/data comparisons passed. Twelve panel files are explicit missing-source notices; panel 3h exports original images only. Related-version limitations and missing RDKit remain documented. No full-figure pixel-identical reproduction is claimed.",
+  "successful_panel_runs": [
+    {
+      "panel": "1a",
+      "record": "outputs/20261216_114342_1a_pd_kxzhl/run_record.json",
+      "success": true,
+      "code": [
+        {
+          "file": "Figure1/panel_1a.py",
+          "sha256": "2ac0472526ab5317cae183aa396654502f13247d2b75ae7ba62a559770fe9b72"
+        },
+        {
+          "file": "shared/overview_primitives.py",
+          "sha256": "362df2a1c08916600594de814d945a8188b0526b26230219a880c6444bbffba7"
+        }
+      ],
+      "outputs": [
+        "panel_1a.pdf",
+        "panel_1a.svg"
+      ]
+    },
+    {
+      "panel": "1g",
+      "record": "outputs/20261216_114342_1g_3u70lqsh/run_record.json",
+      "success": true,
+      "code": [
+        {
+          "file": "Figure1/panel_1g.R",
+          "sha256": "20fd0037cd155af9ceb2a8d560384f31ecf9c7fae4daed3965fc49c6a4dc26df"
+        },
+        {
+          "file": "shared/genus_palette.R",
+          "sha256": "8f1e9004998126259d1dda3f066a3e060edde2a89ecbb6c36ae09a9f8c7acb2b"
+        }
+      ],
+      "outputs": [
+        "panel_1g.pdf"
+      ]
+    },
+    {
+      "panel": "1d",
+      "record": "outputs/20261216_114343_1d_0lorkuax/run_record.json",
+      "success": true,
+      "code": [
+        {
+          "file": "Figure1/panel_1d.R",
+          "sha256": "036fa8eaac7c2082539b4293732de142b71c2508938bdfbc84507f1366d619f4"
+        }
+      ],
+      "outputs": [
+        "panel_1d.pdf"
+      ]
+    },
+    {
+      "panel": "1e",
+      "record": "outputs/20261216_114343_1e_osw_dayy/run_record.json",
+      "success": true,
+      "code": [
+        {
+          "file": "Figure1/panel_1e.R",
+          "sha256": "9d7279ba0c2e5ab1dabba18bc9edd92db2d40b52caece1aea98a78b98075fe14"
+        }
+      ],
+      "outputs": [
+        "panel_1e.pdf"
+      ]
+    },
+    {
+      "panel": "2a",
+      "record": "outputs/20261216_114343_2a_pknn3ios/run_record.json",
+      "success": true,
+      "code": [
+        {
+          "file": "Figure2/panel_2a.py",
+          "sha256": "9d9ce1ceccdcaa1aa6fd1ac33303238f8f187cc15db5cd9b2e6920c94415dbd4"
+        },
+        {
+          "file": "shared/cluster_profiles.R",
+          "sha256": "8d09a29c6cae101f7f07676c8950c24eececb049dd9084ce8d8b65a42efb1615"
+        }
+      ],
+      "outputs": [
+        "panel_2a.pdf"
+      ]
+    },
+    {
+      "panel": "3a",
+      "record": "outputs/20261216_114343_3a_2qg9q9ea/run_record.json",
+      "success": true,
+      "code": [
+        {
+          "file": "Figure3/panel_3a.js",
+          "sha256": "2bbe4cca7ba7d942f81c115c9f849b44d06739ace910ede7ba2e913810e26c61"
+        }
+      ],
+      "outputs": [
+        "panel_3a.svg"
+      ]
+    },
+    {
+      "panel": "3h",
+      "record": "outputs/20261216_114344_3h_u8dymeqt/run_record.json",
+      "success": true,
+      "code": [
+        {
+          "file": "Figure3/panel_3h.py",
+          "sha256": "30ef604864a766ee5ed92f20c32cfcba60df61313ef4db801cb80e836fac70c8"
+        }
+      ],
+      "outputs": [
+        "panel_3h_Fn.tif",
+        "panel_3h_Ra.tif",
+        "panel_3h_pa.tif",
+        "panel_3h_pg.tif",
+        "panel_3h_pm.tif"
+      ]
+    },
+    {
+      "panel": "3i",
+      "record": "outputs/20261216_114344_3i_q7ykftlf/run_record.json",
+      "success": true,
+      "code": [
+        {
+          "file": "Figure3/panel_3i.py",
+          "sha256": "818b7da3525408e06ab17db9205bed684beaa308ee661a4abc256120fbc398b9"
+        }
+      ],
+      "outputs": [
+        "panel_3i.svg"
+      ]
+    },
+    {
+      "panel": "3j",
+      "record": "outputs/20261216_114345_3j_cigfmlb0/run_record.json",
+      "success": true,
+      "code": [
+        {
+          "file": "Figure3/panel_3j.py",
+          "sha256": "eb3946a9fc18d68f6d069151db23512aadafef40407cf2913e7cfa65386353c1"
+        },
+        {
+          "file": "shared/biofilm_reference_values.R",
+          "sha256": "9f7fdaa9210dc4b9e05718488bad39d8843c5aa0ac2bbb85c29a5e599fef0683"
+        }
+      ],
+      "outputs": [
+        "panel_3j.svg"
+      ]
+    },
+    {
+      "panel": "4i",
+      "record": "outputs/20261216_114347_4i_67g8si73/run_record.json",
+      "success": true,
+      "code": [
+        {
+          "file": "Figure4/panel_4i.R",
+          "sha256": "ba7b76a2a520bb6926308f215433c037b26b2f18707a2bb725fa59c53cbb5360"
+        }
+      ],
+      "outputs": [
+        "panel_4i_dose_response.pdf",
+        "panel_4i_sensorgram.pdf"
+      ]
+    },
+    {
+      "panel": "5a",
+      "record": "outputs/20261216_114349_5a_icewn8ff/run_record.json",
+      "success": true,
+      "code": [
+        {
+          "file": "Figure5/panel_5a.py",
+          "sha256": "ef61b3bee1722050eba0d99f324953a42deb244ffa3b2b136a618883e7d1ffad"
+        }
+      ],
+      "outputs": [
+        "panel_5a.pdf"
+      ]
+    },
+    {
+      "panel": "5b",
+      "record": "outputs/20261216_114349_5b_yow5pgam/run_record.json",
+      "success": true,
+      "code": [
+        {
+          "file": "Figure5/panel_5b.R",
+          "sha256": "7ee9f116db70550c02331e902d8ba4f95be89c65c483aa4bd2e0ac8dc57f5ba3"
+        }
+      ],
+      "outputs": [
+        "panel_5b.pdf"
+      ]
+    },
+    {
+      "panel": "5c",
+      "record": "outputs/20261216_114351_5c_bk77t6mu/run_record.json",
+      "success": true,
+      "code": [
+        {
+          "file": "Figure5/panel_5c.R",
+          "sha256": "41b1b6b31dc9e31418ef84a5cb9d81d97dc146bc57ca05ee48c20d06ce1e46eb"
+        }
+      ],
+      "outputs": [
+        "panel_5c.pdf"
+      ]
+    },
+    {
+      "panel": "5d",
+      "record": "outputs/20261216_114540_5d_2aag7fzp/run_record.json",
+      "success": true,
+      "code": [
+        {
+          "file": "Figure5/panel_5d.R",
+          "sha256": "8bf03ec84aa3c49f5b773b2035ed56d51277d60532ea8a1161432782d52c1a4e"
+        }
+      ],
+      "outputs": [
+        "panel_5d.pdf"
+      ]
+    },
+    {
+      "panel": "5e",
+      "record": "outputs/20261216_114351_5e_jkkwgt01/run_record.json",
+      "success": true,
+      "code": [
+        {
+          "file": "Figure5/panel_5e.R",
+          "sha256": "40a3c9e1566ef4addd97beac5f3d5b7b0632fcffac7885c63bb51c44c24760ca"
+        }
+      ],
+      "outputs": [
+        "panel_5e.pdf"
+      ]
+    },
+    {
+      "panel": "5f",
+      "record": "outputs/20261216_114351_5f_x8_zwen0/run_record.json",
+      "success": true,
+      "code": [
+        {
+          "file": "Figure5/panel_5f.R",
+          "sha256": "a5dcfddb7216df63824a9f44c6bace710b3749bdd55865858fca5f8bae7d3579"
+        }
+      ],
+      "outputs": [
+        "panel_5f.pdf"
+      ]
+    },
+    {
+      "panel": "4b",
+      "record": "outputs/20261216_114433_4b_3hhc8tk4/run_record.json",
+      "success": true,
+      "code": [
+        {
+          "file": "Figure4/panel_4b.R",
+          "sha256": "b1d8de92184cacecaf18c758fc8ac01de66da48be501e3a83582d22ac6f39fd8"
+        }
+      ],
+      "outputs": [
+        "panel_4b.pdf"
+      ]
+    },
+    {
+      "panel": "4d",
+      "record": "outputs/20261216_114433_4d_go0rx1_d/run_record.json",
+      "success": true,
+      "code": [
+        {
+          "file": "Figure4/panel_4d.R",
+          "sha256": "f9f1da0d8b7724091922da535679a89e0cd3bd0733a4aa03eb87589c8c2d5341"
+        }
+      ],
+      "outputs": [
+        "panel_4d.pdf"
+      ]
+    },
+    {
+      "panel": "4c",
+      "record": "outputs/20261216_114435_4c_wf5p70tf/run_record.json",
+      "success": true,
+      "code": [
+        {
+          "file": "Figure4/panel_4c.R",
+          "sha256": "3a48727ee21d6e0ea5307590520df012959b9f79ab2d43a30b19c4792aca789f"
+        }
+      ],
+      "outputs": [
+        "panel_4c.pdf"
+      ]
+    },
+    {
+      "panel": "4e",
+      "record": "outputs/20261216_114435_4e__fd8kjax/run_record.json",
+      "success": true,
+      "code": [
+        {
+          "file": "Figure4/panel_4e.R",
+          "sha256": "23bc5ee17c493b1bf2da499142d87adb2178949c2f531340ea0ea3072b04b69e"
+        }
+      ],
+      "outputs": [
+        "panel_4e.pdf"
+      ]
+    }
+  ],
+  "data_regression_checks": [
+    {
+      "check": "1g saved plot data",
+      "passed": true,
+      "rows": 420
+    },
+    {
+      "check": "2a saved plot data",
+      "passed": true,
+      "rows": 236
+    },
+    {
+      "check": "3i saved plot data",
+      "passed": true,
+      "rows": 30
+    },
+    {
+      "check": "3j saved plot data",
+      "passed": true,
+      "rows": 40
+    },
+    {
+      "check": "4b saved plot data",
+      "passed": true,
+      "rows": 12
+    },
+    {
+      "check": "4c saved plot data",
+      "passed": true,
+      "rows": 2054
+    },
+    {
+      "check": "1d fitted trend",
+      "passed": true,
+      "rows": 1200
+    },
+    {
+      "check": "1d Cosinor statistics",
+      "passed": true,
+      "rows": 2
+    },
+    {
+      "check": "1e fitted trend",
+      "passed": true,
+      "rows": 1200
+    },
+    {
+      "check": "1e Cosinor statistics",
+      "passed": true,
+      "rows": 2
+    },
+    {
+      "check": "5c plotted values",
+      "passed": true,
+      "rows": 12
+    },
+    {
+      "check": "5c test c_WT",
+      "passed": true
+    },
+    {
+      "check": "5c test c_delta_porU",
+      "passed": true
+    },
+    {
+      "check": "5d plotted values",
+      "passed": true,
+      "rows": 20
+    },
+    {
+      "check": "5d test d_enzyme",
+      "passed": true
+    },
+    {
+      "check": "5d test e_enzyme",
+      "passed": true
+    },
+    {
+      "check": "5e plotted values",
+      "passed": true,
+      "rows": 12
+    },
+    {
+      "check": "5e test e_delta_porU",
+      "passed": true
+    },
+    {
+      "check": "5e test e_WT",
+      "passed": true
+    },
+    {
+      "check": "5f plotted values",
+      "passed": true,
+      "rows": 12
+    },
+    {
+      "check": "5f test f_delta_porU",
+      "passed": true
+    },
+    {
+      "check": "5f test f_WT",
+      "passed": true
+    },
+    {
+      "check": "5b image densitometry",
+      "passed": true,
+      "rows": 16
+    },
+    {
+      "check": "4d historical enrichment values",
+      "passed": true,
+      "detail": "Equal within 1e-10 tolerance."
+    },
+    {
+      "check": "4e normalized_counts",
+      "passed": true,
+      "detail": "Equal within 1e-10 tolerance."
+    },
+    {
+      "check": "4e log2_normalized",
+      "passed": true,
+      "detail": "Equal within 1e-10 tolerance."
+    },
+    {
+      "check": "4e row_zscore",
+      "passed": true,
+      "detail": "Equal within 1e-10 tolerance."
+    },
+    {
+      "check": "4e annotation",
+      "passed": true,
+      "detail": "Equal within 1e-10 tolerance."
+    }
+  ],
+  "original_integrity": {
+    "files_checked": 107,
+    "all_unchanged": true
+  },
+  "missing_source_behavior": "PASS: panel 2d stops explicitly and creates no output workspace.",
+  "structure_checks": {
+    "figure_directories": 5,
+    "panel_code_files": 42,
+    "shared_helpers": 4,
+    "per_panel_code_directories": 0
+  },
+  "language_check": "PASS: all active code filenames, comments, documentation and CLI text are English; original lookup identifiers are preserved as Unicode escapes.",
+  "github_packaging": {
+    "date": "2026-12-16",
+    "notice_files_updated": [
+      "Figure2/panel_2d.py",
+      "Figure2/panel_2e.py",
+      "Figure2/panel_2f.py",
+      "Figure2/panel_2g.py",
+      "Figure2/panel_2h.py",
+      "Figure2/panel_2i.py",
+      "Figure3/panel_3b.py",
+      "Figure3/panel_3c.py",
+      "Figure3/panel_3d.py",
+      "Figure3/panel_3f.py",
+      "Figure3/panel_3g.py",
+      "Figure3/panel_3k.py"
+    ],
+    "change": "Updated missing-source messages to point to the retained README.md and manifest.json; syntax checked again. Plotting implementations are unchanged.",
+    "historical_runs": "Execution and numerical comparisons were recorded before GitHub packaging. Referenced outputs remain in the original local project and are not distributed in this repository."
+  }
+}

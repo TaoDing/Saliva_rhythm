@@ -1,0 +1,43 @@
+Panel	Title	Code_file	Status	Source_data_sheet	Notes
+1a	Study-design schematic	Figure1/panel_1a.py	plotting_code		The overview is an editable schematic. Final arrangement in the manuscript was completed in Illustrator.
+1b	Bray-Curtis PCoA coordinates	Figure1/panel_1b.R	plotting_code	F1b_PCoA	The located script uses 68% ellipses; the manuscript legend states 90%. The archived analysis setting is retained.
+1c	Top 20 genus trajectories	Figure1/panel_1c.R	plotting_code	F1c_Top20_genera	The original Day1-Day6 analysis also computes supporting diversity and ordination results. Only the genus-composition panel is collected as the deliverable.
+1d	Shannon diversity	Figure1/panel_1d.R	plotting_code	F1de_Sample_values; F1de_Fitted_trends; F1de_Statistics	Uses the refined smoothing mode. Shared calculations for both metrics retain the original bootstrap random-number order; this file exports Shannon diversity only.
+1e	Bacterial load	Figure1/panel_1e.R	plotting_code	F1de_Sample_values; F1de_Fitted_trends; F1de_Statistics	Uses the refined smoothing mode. Shared calculations for both metrics retain the original bootstrap random-number order; this file exports bacterial load only.
+1f	Species rhythmicity	Figure1/panel_1f.R	plotting_code	F1f_Rhythmicity	Uses the updated metagenomic table and the original Cosinor settings. JTK remains a supporting calculation; only the Cosinor panel is collected.
+1g	Ten rhythmic-species trajectories	Figure1/panel_1g.R	plotting_code	F1g_Species_points	Uses saved rhythmicity results and the original genus palette. Error bars are SE.
+2a	Seven-time-point species clusters	Figure2/panel_2a.py	plotting_code	F2a_Clusters	R computes clustering and Python draws the panel. The main figure is exported as a single-page PDF; the diagnostic scene is not included in that PDF.
+2b	Three-state PCoA	Figure2/panel_2b.R	plotting_code	F2b_PCoA	Uses the saved seven-time-point PCoA to align axis orientation. Code uses 68% ellipses; the legend states 90%.
+2c	Night-versus-Day LEfSe	Figure2/panel_2c.R	related_version	F2c_LEfSe_results	Related version only: the available LEfSe result selects 30 taxa, whereas the manuscript displays approximately 13. The final selection code was not located.
+2d	Four representative species	Figure2/panel_2d.py	data_available_code_missing	F2d_Species_states	Sample-level abundance data are available, but the final density-plot code and smoothing parameters were not located.
+2e	Predicted pathway box plots	Figure2/panel_2e.py	source_missing		The final pathway box-plot code and pathway abundance input were not located. Historical MetaCyc snippets do not establish the final source.
+2f	Pathway heat map	Figure2/panel_2f.py	source_missing		The final pathway heat-map code, pathway-by-sample matrix and sample order were not located.
+2g	Arginine, histidine and lysine intensities	Figure2/panel_2g.py	source_missing		The amino-acid peak-intensity table and final plotting code were not located.
+2h	Phylogeny and amino-acid-metabolism genes	Figure2/panel_2h.py	source_missing		The final phylogenetic tree, gene-presence matrix and plotting code were not located.
+2i	Single-carbon-source growth	Figure2/panel_2i.py	source_missing		The single-carbon-source OD600 time series and plotting code were not located.
+3a	Peptidase workflow	Figure3/panel_3a.js	plotting_code	Non_tabular_manifest	Editable workflow schematic. Uses Node.js and sharp.
+3b	Peptidase diversity	Figure3/panel_3b.py	source_missing		The peptidase-diversity table, metric definition and plotting code were not located.
+3c	Peptidase-family differential abundance	Figure3/panel_3c.py	source_missing		The peptidase-family differential-abundance results and plotting code were not located.
+3d	Species peptidase repertoires	Figure3/panel_3d.py	source_missing		The final eHOMD-MEROPS annotation summary and plotting code were not located.
+3e	Hst5 structure and sequence	Figure3/panel_3e.py	plotting_code	Non_tabular_manifest	Constructs the Hst5 chemical structure and sequence. Requires RDKit.
+3f	Intact Hst5 concentration	Figure3/panel_3f.py	source_missing		The intact-Hst5 quantification table and plotting code were not located.
+3g	Hst5-derived fragments	Figure3/panel_3g.py	source_missing		The peptide-fragment peak table, feature-to-peptide mapping and plotting code were not located.
+3h	Hst5 degradation gels	Figure3/panel_3h.py	original_image_assets	Non_tabular_manifest	Asset-only export: copies the five available original gel TIFF files without cropping or modifying pixels. The final gel montage/cropping instructions were not located.
+3i	Hst5-associated CFU growth	Figure3/panel_3i.py	plotting_code	F3i_CFU_growth	Uses mean +/- SEM and does not add significance tests. The manuscript legend states SD. Original repeat definitions and species-specific endpoints are retained.
+3j	Biofilm OD595	Figure3/panel_3j.py	plotting_code	F3j_Biofilm_OD595	Averages four wells within each run, then summarizes four runs using SEM. Historical count vectors are retained only for the original numerical cross-check.
+3k	Representative biofilm images	Figure3/panel_3k.py	original_images_missing	Non_tabular_manifest	The assembled manuscript contains the representative biofilm photographs, but separate original photographs and assembly code were not located.
+4a	Experimental workflow	Figure4/panel_4a.py	plotting_code	Non_tabular_manifest	Editable experimental-design schematic. No numerical assay results are generated.
+4b	RNA-seq PCA	Figure4/panel_4b.R	plotting_code	F4b_RNAseq_PCA	PCA uses the original scaled raw-count convention and 90% t ellipses. Differential-expression calculations are excluded from this panel file.
+4c	Differential expression	Figure4/panel_4c.R	plotting_code	F4c_DESeq2	The source uses adjusted P < 0.01 and abs(log2FC) > 0.25, unlike the manuscript legend. These settings are retained. PCA code is excluded from this panel file.
+4d	Functional enrichment	Figure4/panel_4d.R	plotting_code	F4d_Enrichment	Replots the 13 historical enrichment terms saved in the notebook. This is not a rerun of the newer enrichment analysis.
+4e	T9SS expression heat map	Figure4/panel_4e.R	related_version	F4e_T9SS_expression	Related version only: the located code draws 24 genes; the manuscript displays 17. Final row-selection/layout code was not located.
+4f	Proteolysis and RgpA ELISA	Figure4/panel_4f.R	plotting_code	F4f_Assays	Both assays belong to panel 4f. Values are encoded in the source script: raw fluorescence and raw ELISA OD450. The latter is an ELISA signal, not catalytic activity.
+4g	IL1B and TNFA qPCR	Figure4/panel_4g.R	plotting_code	F4g_Cytokine_qPCR	Uses the recorded Fc column for WT exposure. No Ct normalization is recalculated.
+4h	PorU-Hst5 structural model	Figure4/panel_4h.py	related_version	Non_tabular_manifest	Related version only: assembles existing molecular renderings and docking-audit information. It does not rerun docking or recreate the upper T9SS/PorU cartoon.
+4i	SPR binding analysis	Figure4/panel_4i.R	plotting_code	F4i_SPR_sensorgrams; F4i_SPR_dose; F4i_SPR_fit	Both the sensorgram and dose-response plots belong to panel 4i. The obsolete Windows working-directory command is removed; fit parameters are unchanged.
+5a	porU deletion workflow	Figure5/panel_5a.py	plotting_code	Non_tabular_manifest	Editable experimental schematic. Generated documentation is in English.
+5b	Hst5 gel densitometry	Figure5/panel_5b.R	plotting_code	F5b_Hst5_degradation	Single-image gel densitometry for each strain. No biological replicate error bars or statistical tests are added. ROI geometry and normalization are unchanged.
+5c	WT and delta_porU CFU growth	Figure5/panel_5c.R	plotting_code	F5c_CFU_growth; F5_Statistics	Independent CFU panel extracted from the former c-g script. Uses the same three experimental blocks, SD and within-genotype Welch tests.
+5d	WT and delta_porU proteolysis	Figure5/panel_5d.R	plotting_code	F5d_Protease; F5_Statistics	Combines the former WT panel d and mutant panel e into the current panel 5d. Uses the original RFU/normalizer values and SD; the RFU/mg unit remains unverified.
+5e	IL1B qPCR	Figure5/panel_5e.R	plotting_code	F5ef_Cytokine_qPCR; F5_Statistics	IL1B-only panel extracted from the former panel f. Current label is e. Original Fc values, Welch tests and +/-2 SD error bars are retained; the legend states SD.
+5f	TNFA qPCR	Figure5/panel_5f.R	plotting_code	F5ef_Cytokine_qPCR; F5_Statistics	TNFA-only panel extracted from the former panel g. Current label is f. Original Fc values, Welch tests and +/-2 SD error bars are retained; the legend states SD.

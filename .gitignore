@@ -1,0 +1,16 @@
+# Generated outputs and staged copies of source inputs
+outputs/
+
+# Local environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.DS_Store
+.env
+.env.*

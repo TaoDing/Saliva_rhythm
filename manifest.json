@@ -1,0 +1,1957 @@
+{
+  "schema_version": 2,
+  "edition": "English panel-level code files within Figure directories",
+  "date": "2026-12-16",
+  "baseline": "2026-12-14 manuscript and the approved Figure_1-5 PNG/AI files",
+  "project_root_relative": "../..",
+  "panels": [
+    {
+      "panel": "1a",
+      "figure": 1,
+      "title": "Study-design schematic",
+      "status": "plotting_code",
+      "code": "Figure1/panel_1a.py",
+      "stage_path": "Figure/Figure1a_overview/build_figure1a_v2.py",
+      "helpers": [
+        "overview_primitives.py"
+      ],
+      "pre_steps": [],
+      "inputs": [],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "Figure/Figure1a_overview/Figure1a_study_overview_v2_editable.svg",
+          "name": "panel_1a.svg"
+        },
+        {
+          "pattern": "Figure/Figure1a_overview/Figure1a_study_overview_v2_editable.pdf",
+          "name": "panel_1a.pdf"
+        }
+      ],
+      "r_packages": [],
+      "python_imports": [
+        "pathlib"
+      ],
+      "source_data_sheet": "",
+      "note": "The overview is an editable schematic. Final arrangement in the manuscript was completed in Illustrator.",
+      "source_provenance": [
+        {
+          "original_path": "Figure/Figure1a_overview/build_figure1a_v2.py",
+          "sha256": "43c13a0f99cfeaaa28de0c226ff67a69894627a0f6f139d27db2ca3f4298351f"
+        }
+      ],
+      "sha256": "2ac0472526ab5317cae183aa396654502f13247d2b75ae7ba62a559770fe9b72"
+    },
+    {
+      "panel": "1b",
+      "figure": 1,
+      "title": "Bray-Curtis PCoA coordinates",
+      "status": "plotting_code",
+      "code": "Figure1/panel_1b.R",
+      "stage_path": "Metagenomic/run_metagenomic_pcoa.R",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [
+        {
+          "original_path": "Metagenomic/Species_table.txt",
+          "stage_path": "Metagenomic/Species_table.txt",
+          "sha256": "58ab09c6ed233ca140dbe451e2e8940c8f9dc9c04d4eb841d7e8c034f62bc00b"
+        },
+        {
+          "original_path": "Metagenomic/metatable.txt",
+          "stage_path": "Metagenomic/metatable.txt",
+          "sha256": "cd403795af582c7a3f225c3af534fd485812e44e4971e94a0888cf1f3e6dc80f"
+        },
+        {
+          "original_path": "Metagenomic/Tax_table.txt",
+          "stage_path": "Metagenomic/Tax_table.txt",
+          "sha256": "991551334fa8054a1a1347de7c5e681d9dd8ac396a703e3ec99140d1bed9eaf5"
+        }
+      ],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "Metagenomic/pcoa_results/figures/metagenomic_species_bray_pcoa.pdf",
+          "name": "panel_1b.pdf"
+        }
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "grid",
+        "tidyr",
+        "vegan"
+      ],
+      "python_imports": [],
+      "source_data_sheet": "F1b_PCoA",
+      "note": "The located script uses 68% ellipses; the manuscript legend states 90%. The archived analysis setting is retained.",
+      "source_provenance": [
+        {
+          "original_path": "Metagenomic/run_metagenomic_pcoa.R",
+          "sha256": "1bf350059143e28d547564d169d14f235e8dc7c18983e9ff88d7379cde4278cc"
+        }
+      ],
+      "sha256": "b51c98a1ef682eb882a3c16f1ed64a777112a9ba2d03387278a99d42c2c73edb"
+    },
+    {
+      "panel": "1c",
+      "figure": 1,
+      "title": "Top 20 genus trajectories",
+      "status": "plotting_code",
+      "code": "Figure1/panel_1c.R",
+      "stage_path": "16s/run_day1_day6_alpha_analysis.R",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [
+        {
+          "original_path": "16s/feature-table.10000.biom",
+          "stage_path": "16s/feature-table.10000.biom",
+          "sha256": "99a2b72894aee573e35fcdac8077cddb3ad0d36f72d1fc1f97ef1f61ad936fd7"
+        },
+        {
+          "original_path": "16s/saliva_metadata.xlsx",
+          "stage_path": "16s/saliva_metadata.xlsx",
+          "sha256": "c14a9a6e6484f08cf71c7ea1e14482d30518dac55f23600d9dd856607751bf1f"
+        },
+        {
+          "original_path": "16s/silva.taxonomy.txt",
+          "stage_path": "16s/silva.taxonomy.txt",
+          "sha256": "aa2878ad9c59d91f1a1869ef8f1dd05d8dc67c1d2b628e7cf09d1a9e70f6366e"
+        }
+      ],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "16s/day1_day6_alpha_results/figures/top20_genus_composition_42_timepoints.pdf",
+          "name": "panel_1c.pdf"
+        }
+      ],
+      "r_packages": [
+        "Matrix",
+        "dplyr",
+        "ggplot2",
+        "ggrepel",
+        "grDevices",
+        "grid",
+        "lme4",
+        "lmerTest",
+        "patchwork",
+        "readxl",
+        "rhdf5",
+        "tidyr",
+        "tseries",
+        "vegan"
+      ],
+      "python_imports": [],
+      "source_data_sheet": "F1c_Top20_genera",
+      "note": "The original Day1-Day6 analysis also computes supporting diversity and ordination results. Only the genus-composition panel is collected as the deliverable.",
+      "source_provenance": [
+        {
+          "original_path": "16s/run_day1_day6_alpha_analysis.R",
+          "sha256": "7d98f09e9fff17963d7a7d920df91ef974e5bed92d766e9b54c72b26997698d2"
+        }
+      ],
+      "sha256": "4166cb1b3abf96432bcf4ad3a534cb2e735f46fee3d0d12f9fad483653455275"
+    },
+    {
+      "panel": "1d",
+      "figure": 1,
+      "title": "Shannon diversity",
+      "status": "plotting_code",
+      "code": "Figure1/panel_1d.R",
+      "stage_path": "16s/run_alpha_qpcr_day1_day6.R",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [
+        {
+          "original_path": "16s/feature-table.10000.biom",
+          "stage_path": "16s/feature-table.10000.biom",
+          "sha256": "99a2b72894aee573e35fcdac8077cddb3ad0d36f72d1fc1f97ef1f61ad936fd7"
+        },
+        {
+          "original_path": "16s/saliva_metadata.xlsx",
+          "stage_path": "16s/saliva_metadata.xlsx",
+          "sha256": "c14a9a6e6484f08cf71c7ea1e14482d30518dac55f23600d9dd856607751bf1f"
+        },
+        {
+          "original_path": "16s/silva.taxonomy.txt",
+          "stage_path": "16s/silva.taxonomy.txt",
+          "sha256": "aa2878ad9c59d91f1a1869ef8f1dd05d8dc67c1d2b628e7cf09d1a9e70f6366e"
+        },
+        {
+          "original_path": "20211228_qpcr_results.txt",
+          "stage_path": "20211228_qpcr_results.txt",
+          "sha256": "50453f0c244fd45bdaa0bc49d91a91362cbaffa16dde968bcb67db8e6f4c5ca6"
+        },
+        {
+          "original_path": "16s/day1_day6_alpha_results/tables/alpha_diversity_per_sample.csv",
+          "stage_path": "16s/day1_day6_alpha_results/tables/alpha_diversity_per_sample.csv",
+          "sha256": "2065dab14137f09409f772ed7265e8f797ec1a9e73a81ad9b1966a92903597ba"
+        }
+      ],
+      "args": [
+        "--refined"
+      ],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "16s/alpha_qpcr_day1_day6_refined/figures/panel_1d.pdf",
+          "name": "panel_1d.pdf"
+        }
+      ],
+      "r_packages": [
+        "Matrix",
+        "MetaCycle",
+        "dplyr",
+        "ggplot2",
+        "grDevices",
+        "lme4",
+        "patchwork",
+        "readxl",
+        "rhdf5",
+        "tseries"
+      ],
+      "python_imports": [],
+      "source_data_sheet": "F1de_Sample_values; F1de_Fitted_trends; F1de_Statistics",
+      "note": "Uses the refined smoothing mode. Shared calculations for both metrics retain the original bootstrap random-number order; this file exports Shannon diversity only.",
+      "source_provenance": [
+        {
+          "original_path": "16s/run_alpha_qpcr_day1_day6.R",
+          "sha256": "bafe398baac21e0eea102ee9df24fd7a1e152906362914b6b66b4771c1f94f0f"
+        }
+      ],
+      "sha256": "036fa8eaac7c2082539b4293732de142b71c2508938bdfbc84507f1366d619f4"
+    },
+    {
+      "panel": "1e",
+      "figure": 1,
+      "title": "Bacterial load",
+      "status": "plotting_code",
+      "code": "Figure1/panel_1e.R",
+      "stage_path": "16s/run_alpha_qpcr_day1_day6.R",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [
+        {
+          "original_path": "16s/feature-table.10000.biom",
+          "stage_path": "16s/feature-table.10000.biom",
+          "sha256": "99a2b72894aee573e35fcdac8077cddb3ad0d36f72d1fc1f97ef1f61ad936fd7"
+        },
+        {
+          "original_path": "16s/saliva_metadata.xlsx",
+          "stage_path": "16s/saliva_metadata.xlsx",
+          "sha256": "c14a9a6e6484f08cf71c7ea1e14482d30518dac55f23600d9dd856607751bf1f"
+        },
+        {
+          "original_path": "16s/silva.taxonomy.txt",
+          "stage_path": "16s/silva.taxonomy.txt",
+          "sha256": "aa2878ad9c59d91f1a1869ef8f1dd05d8dc67c1d2b628e7cf09d1a9e70f6366e"
+        },
+        {
+          "original_path": "20211228_qpcr_results.txt",
+          "stage_path": "20211228_qpcr_results.txt",
+          "sha256": "50453f0c244fd45bdaa0bc49d91a91362cbaffa16dde968bcb67db8e6f4c5ca6"
+        },
+        {
+          "original_path": "16s/day1_day6_alpha_results/tables/alpha_diversity_per_sample.csv",
+          "stage_path": "16s/day1_day6_alpha_results/tables/alpha_diversity_per_sample.csv",
+          "sha256": "2065dab14137f09409f772ed7265e8f797ec1a9e73a81ad9b1966a92903597ba"
+        }
+      ],
+      "args": [
+        "--refined"
+      ],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "16s/alpha_qpcr_day1_day6_refined/figures/panel_1e.pdf",
+          "name": "panel_1e.pdf"
+        }
+      ],
+      "r_packages": [
+        "Matrix",
+        "MetaCycle",
+        "dplyr",
+        "ggplot2",
+        "grDevices",
+        "lme4",
+        "patchwork",
+        "readxl",
+        "rhdf5",
+        "tseries"
+      ],
+      "python_imports": [],
+      "source_data_sheet": "F1de_Sample_values; F1de_Fitted_trends; F1de_Statistics",
+      "note": "Uses the refined smoothing mode. Shared calculations for both metrics retain the original bootstrap random-number order; this file exports bacterial load only.",
+      "source_provenance": [
+        {
+          "original_path": "16s/run_alpha_qpcr_day1_day6.R",
+          "sha256": "bafe398baac21e0eea102ee9df24fd7a1e152906362914b6b66b4771c1f94f0f"
+        }
+      ],
+      "sha256": "9d7279ba0c2e5ab1dabba18bc9edd92db2d40b52caece1aea98a78b98075fe14"
+    },
+    {
+      "panel": "1f",
+      "figure": 1,
+      "title": "Species rhythmicity",
+      "status": "plotting_code",
+      "code": "Figure1/panel_1f.R",
+      "stage_path": "run_taxon_cosinor_jtk.R",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [
+        {
+          "original_path": "Metagenomic/Species_table.txt",
+          "stage_path": "Metagenomic/Species_table.txt",
+          "sha256": "58ab09c6ed233ca140dbe451e2e8940c8f9dc9c04d4eb841d7e8c034f62bc00b"
+        },
+        {
+          "original_path": "Metagenomic/metatable.txt",
+          "stage_path": "Metagenomic/metatable.txt",
+          "sha256": "cd403795af582c7a3f225c3af534fd485812e44e4971e94a0888cf1f3e6dc80f"
+        },
+        {
+          "original_path": "Metagenomic/Tax_table.txt",
+          "stage_path": "Metagenomic/Tax_table.txt",
+          "sha256": "991551334fa8054a1a1347de7c5e681d9dd8ac396a703e3ec99140d1bed9eaf5"
+        }
+      ],
+      "args": [
+        "--metagenomic-only",
+        "--logp-only",
+        "--top-labels=10"
+      ],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "Metagenomic/rhythm_day1_day6_updated/figures/Metagenomic_species_Cosinor_all_taxa_logp.pdf",
+          "name": "panel_1f.pdf"
+        }
+      ],
+      "r_packages": [
+        "Matrix",
+        "MetaCycle",
+        "dplyr",
+        "ggplot2",
+        "ggrepel",
+        "grDevices",
+        "lme4",
+        "patchwork",
+        "readxl",
+        "rhdf5",
+        "tools"
+      ],
+      "python_imports": [],
+      "source_data_sheet": "F1f_Rhythmicity",
+      "note": "Uses the updated metagenomic table and the original Cosinor settings. JTK remains a supporting calculation; only the Cosinor panel is collected.",
+      "source_provenance": [
+        {
+          "original_path": "run_taxon_cosinor_jtk.R",
+          "sha256": "bcaa88f2932dcc1833e9a627721382227d8bacc2adfb00049430eded0a978992"
+        }
+      ],
+      "sha256": "b94c684aea5c482c76f4c6d5bb18113953fce0db9e87f65b1bb35a71bad8e7f4"
+    },
+    {
+      "panel": "1g",
+      "figure": 1,
+      "title": "Ten rhythmic-species trajectories",
+      "status": "plotting_code",
+      "code": "Figure1/panel_1g.R",
+      "stage_path": "Metagenomic/plot_top10_species_trajectories.R",
+      "helpers": [
+        "genus_palette.R"
+      ],
+      "pre_steps": [],
+      "inputs": [
+        {
+          "original_path": "Metagenomic/Species_table.txt",
+          "stage_path": "Metagenomic/Species_table.txt",
+          "sha256": "58ab09c6ed233ca140dbe451e2e8940c8f9dc9c04d4eb841d7e8c034f62bc00b"
+        },
+        {
+          "original_path": "Metagenomic/metatable.txt",
+          "stage_path": "Metagenomic/metatable.txt",
+          "sha256": "cd403795af582c7a3f225c3af534fd485812e44e4971e94a0888cf1f3e6dc80f"
+        },
+        {
+          "original_path": "Metagenomic/Tax_table.txt",
+          "stage_path": "Metagenomic/Tax_table.txt",
+          "sha256": "991551334fa8054a1a1347de7c5e681d9dd8ac396a703e3ec99140d1bed9eaf5"
+        },
+        {
+          "original_path": "Metagenomic/rhythm_day1_day6_updated/tables/Metagenomic_species_42point_means.csv",
+          "stage_path": "Metagenomic/rhythm_day1_day6_updated/tables/Metagenomic_species_42point_means.csv",
+          "sha256": "8be8948ccae0c063ed7a43cdde7d2d97a5579d941e97bcb07c44bafa26e85c47"
+        },
+        {
+          "original_path": "Metagenomic/rhythm_day1_day6_updated/tables/Metagenomic_species_Cosinor_logp_plotted_points.csv",
+          "stage_path": "Metagenomic/rhythm_day1_day6_updated/tables/Metagenomic_species_Cosinor_logp_plotted_points.csv",
+          "sha256": "ad18c393cdffeae3c43f5bf50c5f784c7900052e9c599851df38d9be173c3f04"
+        },
+        {
+          "original_path": "Metagenomic/rhythm_day1_day6_updated/tables/Metagenomic_species_Cosinor_top10_labelled_taxa.csv",
+          "stage_path": "Metagenomic/rhythm_day1_day6_updated/tables/Metagenomic_species_Cosinor_top10_labelled_taxa.csv",
+          "sha256": "ba86c9ce691e21674549d59c5860564cc53cdec54c678440e066cab15accfa97"
+        },
+        {
+          "original_path": "Metagenomic/rhythm_day1_day6_updated/tables/Metagenomic_species_JTK_logp_plotted_points.csv",
+          "stage_path": "Metagenomic/rhythm_day1_day6_updated/tables/Metagenomic_species_JTK_logp_plotted_points.csv",
+          "sha256": "6e769b2053678fab497cff2d1574860dfa273d6f38b14ddecf2f1770333523b9"
+        },
+        {
+          "original_path": "Metagenomic/rhythm_day1_day6_updated/tables/Metagenomic_species_JTK_raw_output.csv",
+          "stage_path": "Metagenomic/rhythm_day1_day6_updated/tables/Metagenomic_species_JTK_raw_output.csv",
+          "sha256": "21240027f12138285c4f458a71025be8f2714f67284dc3afe9fb024551517aa1"
+        },
+        {
+          "original_path": "Metagenomic/rhythm_day1_day6_updated/tables/Metagenomic_species_JTK_top10_labelled_taxa.csv",
+          "stage_path": "Metagenomic/rhythm_day1_day6_updated/tables/Metagenomic_species_JTK_top10_labelled_taxa.csv",
+          "sha256": "83d12f3091aafc1aebf0fa6d553cef3307683e032514077a3de2f5d332f576b6"
+        },
+        {
+          "original_path": "Metagenomic/rhythm_day1_day6_updated/tables/Metagenomic_species_all_taxa_tests.csv",
+          "stage_path": "Metagenomic/rhythm_day1_day6_updated/tables/Metagenomic_species_all_taxa_tests.csv",
+          "sha256": "909048a62e716befbeedd7e2fde14ea894e401fca8a6346bc8322deff4121713"
+        },
+        {
+          "original_path": "Metagenomic/rhythm_day1_day6_updated/tables/Metagenomic_species_relative_abundance_percent.csv",
+          "stage_path": "Metagenomic/rhythm_day1_day6_updated/tables/Metagenomic_species_relative_abundance_percent.csv",
+          "sha256": "5544fff653dd0d356a5f711711ee305df952886d1de8b182db6436de2df693ce"
+        },
+        {
+          "original_path": "Metagenomic/rhythm_day1_day6_updated/tables/Metagenomic_species_sample_metadata.csv",
+          "stage_path": "Metagenomic/rhythm_day1_day6_updated/tables/Metagenomic_species_sample_metadata.csv",
+          "sha256": "892ab588aaa08cc60fd2341358c4c681cd9b00636403dad3f6a5602926b6ee71"
+        },
+        {
+          "original_path": "Metagenomic/rhythm_day1_day6_updated/tables/all_datasets_taxon_tests.csv",
+          "stage_path": "Metagenomic/rhythm_day1_day6_updated/tables/all_datasets_taxon_tests.csv",
+          "sha256": "909048a62e716befbeedd7e2fde14ea894e401fca8a6346bc8322deff4121713"
+        },
+        {
+          "original_path": "Metagenomic/rhythm_day1_day6_updated/tables/analysis_summary.csv",
+          "stage_path": "Metagenomic/rhythm_day1_day6_updated/tables/analysis_summary.csv",
+          "sha256": "21c73d76fa32a4bd437b1101325bfa4745307acc2f5a8fb304927d5e12ec41c3"
+        },
+        {
+          "original_path": "Metagenomic/rhythm_day1_day6_updated/tables/both_methods_FDR_significant_taxa.csv",
+          "stage_path": "Metagenomic/rhythm_day1_day6_updated/tables/both_methods_FDR_significant_taxa.csv",
+          "sha256": "7db07f58ec9f9fcc132b5b7054140cba93655b4abc4ff5497a2bb0d89fccb23b"
+        },
+        {
+          "original_path": "Metagenomic/rhythm_day1_day6_updated/tables/input_change_audit.csv",
+          "stage_path": "Metagenomic/rhythm_day1_day6_updated/tables/input_change_audit.csv",
+          "sha256": "d80119eba4288efc255770387cf501cf16b2388b6fad5e5b22b2e7870892812d"
+        },
+        {
+          "original_path": "Metagenomic/rhythm_day1_day6_updated/tables/input_checksums.csv",
+          "stage_path": "Metagenomic/rhythm_day1_day6_updated/tables/input_checksums.csv",
+          "sha256": "2e3626edbdaf6006874606c7c7044e66b46f0d065d6ff1a49bb675b32d521a85"
+        }
+      ],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "Metagenomic/rhythm_day1_day6_updated/top10_trajectories/figures/metagenomic_Cosinor_top10_species_42point_trajectories.pdf",
+          "name": "panel_1g.pdf"
+        }
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "grDevices",
+        "grid",
+        "scales",
+        "tidyr",
+        "tools"
+      ],
+      "python_imports": [],
+      "source_data_sheet": "F1g_Species_points",
+      "note": "Uses saved rhythmicity results and the original genus palette. Error bars are SE.",
+      "source_provenance": [
+        {
+          "original_path": "Metagenomic/plot_top10_species_trajectories.R",
+          "sha256": "44eeffed5143450b2a565b4292311725a7284235e382a8bc0cf788932a3791da"
+        }
+      ],
+      "sha256": "20fd0037cd155af9ceb2a8d560384f31ecf9c7fae4daed3965fc49c6a4dc26df"
+    },
+    {
+      "panel": "2a",
+      "figure": 2,
+      "title": "Seven-time-point species clusters",
+      "status": "plotting_code",
+      "code": "Figure2/panel_2a.py",
+      "stage_path": "Metagenomic/seven_timepoint_trajectory_clusters/draw_clusters.py",
+      "helpers": [
+        "cluster_profiles.R"
+      ],
+      "pre_steps": [
+        "cluster_profiles.R"
+      ],
+      "inputs": [
+        {
+          "original_path": "Metagenomic/Species_table.txt",
+          "stage_path": "Metagenomic/Species_table.txt",
+          "sha256": "58ab09c6ed233ca140dbe451e2e8940c8f9dc9c04d4eb841d7e8c034f62bc00b"
+        },
+        {
+          "original_path": "Metagenomic/metatable.txt",
+          "stage_path": "Metagenomic/metatable.txt",
+          "sha256": "cd403795af582c7a3f225c3af534fd485812e44e4971e94a0888cf1f3e6dc80f"
+        },
+        {
+          "original_path": "Metagenomic/Tax_table.txt",
+          "stage_path": "Metagenomic/Tax_table.txt",
+          "sha256": "991551334fa8054a1a1347de7c5e681d9dd8ac396a703e3ec99140d1bed9eaf5"
+        }
+      ],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "Metagenomic/seven_timepoint_trajectory_clusters/all_species_trajectory_clusters.pdf",
+          "name": "panel_2a.pdf"
+        }
+      ],
+      "r_packages": [],
+      "python_imports": [
+        "html",
+        "json",
+        "math",
+        "numpy",
+        "pathlib",
+        "re",
+        "reportlab",
+        "xml"
+      ],
+      "source_data_sheet": "F2a_Clusters",
+      "note": "R computes clustering and Python draws the panel. The main figure is exported as a single-page PDF; the diagnostic scene is not included in that PDF.",
+      "source_provenance": [
+        {
+          "original_path": "Metagenomic/seven_timepoint_trajectory_clusters/draw_clusters.py",
+          "sha256": "b4c5f4345f16ffe575b9050dd5e566c0ede0f669acca31b159ecae07de3b6be7"
+        }
+      ],
+      "sha256": "9d9ce1ceccdcaa1aa6fd1ac33303238f8f187cc15db5cd9b2e6920c94415dbd4"
+    },
+    {
+      "panel": "2b",
+      "figure": 2,
+      "title": "Three-state PCoA",
+      "status": "plotting_code",
+      "code": "Figure2/panel_2b.R",
+      "stage_path": "Metagenomic/plot_pcoa_three_periods.R",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [
+        {
+          "original_path": "Metagenomic/Species_table.txt",
+          "stage_path": "Metagenomic/Species_table.txt",
+          "sha256": "58ab09c6ed233ca140dbe451e2e8940c8f9dc9c04d4eb841d7e8c034f62bc00b"
+        },
+        {
+          "original_path": "Metagenomic/metatable.txt",
+          "stage_path": "Metagenomic/metatable.txt",
+          "sha256": "cd403795af582c7a3f225c3af534fd485812e44e4971e94a0888cf1f3e6dc80f"
+        },
+        {
+          "original_path": "Metagenomic/Tax_table.txt",
+          "stage_path": "Metagenomic/Tax_table.txt",
+          "sha256": "991551334fa8054a1a1347de7c5e681d9dd8ac396a703e3ec99140d1bed9eaf5"
+        },
+        {
+          "original_path": "Metagenomic/pcoa_results/tables/metagenomic_species_bray_pcoa_coordinates.csv",
+          "stage_path": "Metagenomic/pcoa_results/tables/metagenomic_species_bray_pcoa_coordinates.csv",
+          "sha256": "0fd7a616a6f710b9d58ba1c0fd4b43b64dd95dfba7eecdbb2bca03f1a1167c48"
+        }
+      ],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "Metagenomic/pcoa_three_periods/figures/metagenomic_species_pcoa_three_periods.pdf",
+          "name": "panel_2b.pdf"
+        }
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "grDevices",
+        "scales",
+        "tools",
+        "vegan"
+      ],
+      "python_imports": [],
+      "source_data_sheet": "F2b_PCoA",
+      "note": "Uses the saved seven-time-point PCoA to align axis orientation. Code uses 68% ellipses; the legend states 90%.",
+      "source_provenance": [
+        {
+          "original_path": "Metagenomic/plot_pcoa_three_periods.R",
+          "sha256": "61be04fcde1fd545f3a1bd2dddcf798e879839f73c306a0b6d8d2e115ee98eda"
+        }
+      ],
+      "sha256": "ff366ab987a81f53b2ef920deac41d429109e5db90c04dfe8f73bd83b9665df0"
+    },
+    {
+      "panel": "2c",
+      "figure": 2,
+      "title": "Night-versus-Day LEfSe",
+      "status": "related_version",
+      "code": "Figure2/panel_2c.R",
+      "stage_path": "Metagenomic/plot_day_night_lefse.R",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [
+        {
+          "original_path": "Metagenomic/lefse_day_vs_night/tables/lefse_results.res",
+          "stage_path": "Metagenomic/lefse_day_vs_night/tables/lefse_results.res",
+          "sha256": "728534683daa141180b5ddc1ad15d77218bcf9e0bff66bd74bdae9f3a23bbf58"
+        },
+        {
+          "original_path": "Metagenomic/lefse_day_vs_night/tables/all_species_screening_statistics.csv",
+          "stage_path": "Metagenomic/lefse_day_vs_night/tables/all_species_screening_statistics.csv",
+          "sha256": "5c3c5e902ce2a6d0de35de1ff3a2e9067f1a04ad61af3573bee8081ea1e438c4"
+        }
+      ],
+      "args": [],
+      "directories": [
+        "Metagenomic/lefse_day_vs_night/figures",
+        "Metagenomic/lefse_day_vs_night/logs"
+      ],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "Metagenomic/lefse_day_vs_night/figures/Day_vs_Night_LEfSe_LDA.pdf",
+          "name": "panel_2c.pdf"
+        }
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "grDevices"
+      ],
+      "python_imports": [],
+      "source_data_sheet": "F2c_LEfSe_results",
+      "note": "Related version only: the available LEfSe result selects 30 taxa, whereas the manuscript displays approximately 13. The final selection code was not located.",
+      "source_provenance": [
+        {
+          "original_path": "Metagenomic/plot_day_night_lefse.R",
+          "sha256": "70eb57ad40b8eeac52fe944e7d894a2013da597f24956fa3b56a52292bf8f470"
+        }
+      ],
+      "sha256": "1e510633e8c8a1919d777aae1ccb3fbba566507fd689b1df0d96410c92c4b894"
+    },
+    {
+      "panel": "2d",
+      "figure": 2,
+      "title": "Four representative species",
+      "status": "data_available_code_missing",
+      "code": "Figure2/panel_2d.py",
+      "stage_path": null,
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [],
+      "r_packages": [],
+      "python_imports": [],
+      "source_data_sheet": "F2d_Species_states",
+      "note": "Sample-level abundance data are available, but the final density-plot code and smoothing parameters were not located.",
+      "source_provenance": [],
+      "sha256": "37b32289bbd8643933b313757a767b685a996992caf34a28a70b0e7f0c5ff361"
+    },
+    {
+      "panel": "2e",
+      "figure": 2,
+      "title": "Predicted pathway box plots",
+      "status": "source_missing",
+      "code": "Figure2/panel_2e.py",
+      "stage_path": null,
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [],
+      "r_packages": [],
+      "python_imports": [],
+      "source_data_sheet": "",
+      "note": "The final pathway box-plot code and pathway abundance input were not located. Historical MetaCyc snippets do not establish the final source.",
+      "source_provenance": [],
+      "sha256": "8809d6f5ce49aaaf1c1873fa46d7f2e3d673c5f45cb8abfc5b6bd0e00cc3331d"
+    },
+    {
+      "panel": "2f",
+      "figure": 2,
+      "title": "Pathway heat map",
+      "status": "source_missing",
+      "code": "Figure2/panel_2f.py",
+      "stage_path": null,
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [],
+      "r_packages": [],
+      "python_imports": [],
+      "source_data_sheet": "",
+      "note": "The final pathway heat-map code, pathway-by-sample matrix and sample order were not located.",
+      "source_provenance": [],
+      "sha256": "d006fe27d2586f191462d02998ad167d06512bae23851595d479c1276bd8275c"
+    },
+    {
+      "panel": "2g",
+      "figure": 2,
+      "title": "Arginine, histidine and lysine intensities",
+      "status": "source_missing",
+      "code": "Figure2/panel_2g.py",
+      "stage_path": null,
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [],
+      "r_packages": [],
+      "python_imports": [],
+      "source_data_sheet": "",
+      "note": "The amino-acid peak-intensity table and final plotting code were not located.",
+      "source_provenance": [],
+      "sha256": "8e6cd159bf754aec0f09f15c231d013f1d23a4a5890e3e66bc80dd8f5c967696"
+    },
+    {
+      "panel": "2h",
+      "figure": 2,
+      "title": "Phylogeny and amino-acid-metabolism genes",
+      "status": "source_missing",
+      "code": "Figure2/panel_2h.py",
+      "stage_path": null,
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [],
+      "r_packages": [],
+      "python_imports": [],
+      "source_data_sheet": "",
+      "note": "The final phylogenetic tree, gene-presence matrix and plotting code were not located.",
+      "source_provenance": [],
+      "sha256": "b3ca7d9055c9fc302267d750d8a9e193ec36fb80a3345f274a2f1954aa52528f"
+    },
+    {
+      "panel": "2i",
+      "figure": 2,
+      "title": "Single-carbon-source growth",
+      "status": "source_missing",
+      "code": "Figure2/panel_2i.py",
+      "stage_path": null,
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [],
+      "r_packages": [],
+      "python_imports": [],
+      "source_data_sheet": "",
+      "note": "The single-carbon-source OD600 time series and plotting code were not located.",
+      "source_provenance": [],
+      "sha256": "e6b256761e3e7666adc55708ac5fd253eb1fd750a0352d21e1ea454f4f236b23"
+    },
+    {
+      "panel": "3a",
+      "figure": 3,
+      "title": "Peptidase workflow",
+      "status": "plotting_code",
+      "code": "Figure3/panel_3a.js",
+      "stage_path": "Figure/Figure3a_workflow/build_workflow.js",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "Figure/Figure3a_workflow/Figure3a_peptidase_workflow_editable.svg",
+          "name": "panel_3a.svg"
+        }
+      ],
+      "r_packages": [],
+      "python_imports": [],
+      "source_data_sheet": "Non_tabular_manifest",
+      "note": "Editable workflow schematic. Uses Node.js and sharp.",
+      "source_provenance": [
+        {
+          "original_path": "Figure/Figure3a_workflow/build_workflow.js",
+          "sha256": "fd209e37a8da4ee0b910a639dd29726ec6691092df07f2ea279bda1ec4b33776"
+        }
+      ],
+      "sha256": "2bbe4cca7ba7d942f81c115c9f849b44d06739ace910ede7ba2e913810e26c61"
+    },
+    {
+      "panel": "3b",
+      "figure": 3,
+      "title": "Peptidase diversity",
+      "status": "source_missing",
+      "code": "Figure3/panel_3b.py",
+      "stage_path": null,
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [],
+      "r_packages": [],
+      "python_imports": [],
+      "source_data_sheet": "",
+      "note": "The peptidase-diversity table, metric definition and plotting code were not located.",
+      "source_provenance": [],
+      "sha256": "bed6d4b468a2b8cfa25a41229a450fc0269f023da15e3117e393e7cfac5890f8"
+    },
+    {
+      "panel": "3c",
+      "figure": 3,
+      "title": "Peptidase-family differential abundance",
+      "status": "source_missing",
+      "code": "Figure3/panel_3c.py",
+      "stage_path": null,
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [],
+      "r_packages": [],
+      "python_imports": [],
+      "source_data_sheet": "",
+      "note": "The peptidase-family differential-abundance results and plotting code were not located.",
+      "source_provenance": [],
+      "sha256": "af47f82d6e3ad067c43426c4e2555c8bdaeed4b057b8cf641038bfe73794589e"
+    },
+    {
+      "panel": "3d",
+      "figure": 3,
+      "title": "Species peptidase repertoires",
+      "status": "source_missing",
+      "code": "Figure3/panel_3d.py",
+      "stage_path": null,
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [],
+      "r_packages": [],
+      "python_imports": [],
+      "source_data_sheet": "",
+      "note": "The final eHOMD-MEROPS annotation summary and plotting code were not located.",
+      "source_provenance": [],
+      "sha256": "ecb1f0d013443a666105ff97856d5f0fa40df735d793c95016cd9ee4f3a1850b"
+    },
+    {
+      "panel": "3e",
+      "figure": 3,
+      "title": "Hst5 structure and sequence",
+      "status": "plotting_code",
+      "code": "Figure3/panel_3e.py",
+      "stage_path": "Figure/Histatin5_molecule/build_histatin5.py",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "Figure/Histatin5_molecule/*.svg",
+          "name": "panel_3e.svg"
+        }
+      ],
+      "r_packages": [],
+      "python_imports": [
+        "json",
+        "pathlib",
+        "rdkit",
+        "re",
+        "sys",
+        "xml"
+      ],
+      "source_data_sheet": "Non_tabular_manifest",
+      "note": "Constructs the Hst5 chemical structure and sequence. Requires RDKit.",
+      "source_provenance": [
+        {
+          "original_path": "Figure/Histatin5_molecule/build_histatin5.py",
+          "sha256": "764a084efb588d1a35756bf31e4926c93bc07c263177362727f9b8049faea5b9"
+        }
+      ],
+      "sha256": "b745d0545d92bcfbc7f3be968358fb6e93d7e0d6591613cdcc96cc4d9257b15e"
+    },
+    {
+      "panel": "3f",
+      "figure": 3,
+      "title": "Intact Hst5 concentration",
+      "status": "source_missing",
+      "code": "Figure3/panel_3f.py",
+      "stage_path": null,
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [],
+      "r_packages": [],
+      "python_imports": [],
+      "source_data_sheet": "",
+      "note": "The intact-Hst5 quantification table and plotting code were not located.",
+      "source_provenance": [],
+      "sha256": "369f97ae69862daccec06c3406c13981ff28e2d721aa868211a39d1135492fff"
+    },
+    {
+      "panel": "3g",
+      "figure": 3,
+      "title": "Hst5-derived fragments",
+      "status": "source_missing",
+      "code": "Figure3/panel_3g.py",
+      "stage_path": null,
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [],
+      "r_packages": [],
+      "python_imports": [],
+      "source_data_sheet": "",
+      "note": "The peptide-fragment peak table, feature-to-peptide mapping and plotting code were not located.",
+      "source_provenance": [],
+      "sha256": "b52e71f5e972a1ddfe61ebe06356cfbbc5ec1f7a1b5d5fdb60fea2522e69c536"
+    },
+    {
+      "panel": "3h",
+      "figure": 3,
+      "title": "Hst5 degradation gels",
+      "status": "original_image_assets",
+      "code": "Figure3/panel_3h.py",
+      "stage_path": "export_gel_images.py",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [
+        {
+          "original_path": "\u4e94\u79cd\u7ec6\u83cc\u964d\u89e3Hst5\u5bf9\u6bd4/pg.tif",
+          "stage_path": "Hst5_degradation/pg.tif",
+          "sha256": "ffd3b2fccfde999effb0893d253c525cd42655b0c75c6eb77734f2b598aed14d"
+        },
+        {
+          "original_path": "\u4e94\u79cd\u7ec6\u83cc\u964d\u89e3Hst5\u5bf9\u6bd4/pm.tif",
+          "stage_path": "Hst5_degradation/pm.tif",
+          "sha256": "da2757417f6d4d07b6c4010f677434bba2f47f92f48191fd2f1f2ecc95cce41e"
+        },
+        {
+          "original_path": "\u4e94\u79cd\u7ec6\u83cc\u964d\u89e3Hst5\u5bf9\u6bd4/Fn.tif",
+          "stage_path": "Hst5_degradation/Fn.tif",
+          "sha256": "4c7ff437e49ead66786f69e3d3bef7b7532ab645cde38077f18fd122c655a1a6"
+        },
+        {
+          "original_path": "\u4e94\u79cd\u7ec6\u83cc\u964d\u89e3Hst5\u5bf9\u6bd4/Ra.tif",
+          "stage_path": "Hst5_degradation/Ra.tif",
+          "sha256": "6bab4d14e07b81bde4feed65c6a6ba559bcdbc6824b04e300d5395bc9867beba"
+        },
+        {
+          "original_path": "\u4e94\u79cd\u7ec6\u83cc\u964d\u89e3Hst5\u5bf9\u6bd4/pa.tif",
+          "stage_path": "Hst5_degradation/pa.tif",
+          "sha256": "4a9502241cf7321f3b768df45f8450018310c0368689a0fcb6adc63526983bd5"
+        }
+      ],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "panel_assets/panel_3h_pg.tif",
+          "name": "panel_3h_pg.tif"
+        },
+        {
+          "pattern": "panel_assets/panel_3h_pm.tif",
+          "name": "panel_3h_pm.tif"
+        },
+        {
+          "pattern": "panel_assets/panel_3h_Fn.tif",
+          "name": "panel_3h_Fn.tif"
+        },
+        {
+          "pattern": "panel_assets/panel_3h_Ra.tif",
+          "name": "panel_3h_Ra.tif"
+        },
+        {
+          "pattern": "panel_assets/panel_3h_pa.tif",
+          "name": "panel_3h_pa.tif"
+        }
+      ],
+      "r_packages": [],
+      "python_imports": [
+        "pathlib",
+        "shutil"
+      ],
+      "source_data_sheet": "Non_tabular_manifest",
+      "note": "Asset-only export: copies the five available original gel TIFF files without cropping or modifying pixels. The final gel montage/cropping instructions were not located.",
+      "source_provenance": [],
+      "sha256": "30ef604864a766ee5ed92f20c32cfcba60df61313ef4db801cb80e836fac70c8"
+    },
+    {
+      "panel": "3i",
+      "figure": 3,
+      "title": "Hst5-associated CFU growth",
+      "status": "plotting_code",
+      "code": "Figure3/panel_3i.py",
+      "stage_path": "Hst5_growth/combined_figure/plot_growth.py",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [
+        {
+          "original_path": "Hst5\u5bf9\u7ec6\u83cc\u751f\u957f\u4fc3\u8fdb\u5b9e\u9a8c/CFU\u83cc\u843d\u8ba1\u6570\u8bb0\u5f55.xlsx",
+          "stage_path": "Hst5_growth/CFU_counts_raw.xlsx",
+          "sha256": "81dcb533debb6274e2e36c23205db12cc76422b91806e76763de3ebb6eff2add"
+        },
+        {
+          "original_path": "Hst5\u5bf9\u7ec6\u83cc\u751f\u957f\u4fc3\u8fdb\u5b9e\u9a8c/CFU\u83cc\u843d\u8ba1\u6570\u8bb0\u5f55-\u6574\u7406.xlsx",
+          "stage_path": "Hst5_growth/CFU_counts_organized.xlsx",
+          "sha256": "044b65e39db4dd25d7a18a1f2755ea872b018a001523ed3c140a7df7ff44ef5a"
+        }
+      ],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "Hst5_growth/combined_figure/Hst5_five_species_CFU_mean_SEM_editable.svg",
+          "name": "panel_3i.svg"
+        }
+      ],
+      "r_packages": [],
+      "python_imports": [
+        "csv",
+        "hashlib",
+        "html",
+        "json",
+        "math",
+        "openpyxl",
+        "pathlib",
+        "statistics"
+      ],
+      "source_data_sheet": "F3i_CFU_growth",
+      "note": "Uses mean +/- SEM and does not add significance tests. The manuscript legend states SD. Original repeat definitions and species-specific endpoints are retained.",
+      "source_provenance": [
+        {
+          "original_path": "Hst5\u5bf9\u7ec6\u83cc\u751f\u957f\u4fc3\u8fdb\u5b9e\u9a8c/combined_figure/plot_growth.py",
+          "sha256": "ff44ae5f7daae25af0fad8fbbaeb8a22281f926930f3dcad84a4dbef8d59d32a"
+        }
+      ],
+      "sha256": "818b7da3525408e06ab17db9205bed684beaa308ee661a4abc256120fbc398b9"
+    },
+    {
+      "panel": "3j",
+      "figure": 3,
+      "title": "Biofilm OD595",
+      "status": "plotting_code",
+      "code": "Figure3/panel_3j.py",
+      "stage_path": "Biofilm/combined_figure/plot_biofilm.py",
+      "helpers": [
+        "biofilm_reference_values.R"
+      ],
+      "pre_steps": [],
+      "inputs": [
+        {
+          "original_path": "\u751f\u7269\u819c\u6570\u636e/Result1.xlsx",
+          "stage_path": "Biofilm/Result1.xlsx",
+          "sha256": "8576c8ef0431aca9b5220b90bcc6bb4aff8b6325b0a7803e51b0adb098a85be8"
+        },
+        {
+          "original_path": "\u751f\u7269\u819c\u6570\u636e/Result2.xlsx",
+          "stage_path": "Biofilm/Result2.xlsx",
+          "sha256": "ceee2b91a3667f15a57c2308ad7e6589bed56aba05beeb39d6a8b7b974db6273"
+        },
+        {
+          "original_path": "\u751f\u7269\u819c\u6570\u636e/Result3.xlsx",
+          "stage_path": "Biofilm/Result3.xlsx",
+          "sha256": "2ade43a5aea5e630deddafdb0f933380c2a98ddd988e4855b17e33cee6eee297"
+        },
+        {
+          "original_path": "\u751f\u7269\u819c\u6570\u636e/Result4.xlsx",
+          "stage_path": "Biofilm/Result4.xlsx",
+          "sha256": "9a769f8cfdcff4dce0d911b63ccda5cd38669a589b5449fa8077b83956fdd182"
+        }
+      ],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "Biofilm/combined_figure/Hst5_five_species_biofilm_mean_SEM_editable.svg",
+          "name": "panel_3j.svg"
+        }
+      ],
+      "r_packages": [],
+      "python_imports": [
+        "csv",
+        "hashlib",
+        "html",
+        "json",
+        "math",
+        "openpyxl",
+        "pathlib",
+        "re",
+        "statistics"
+      ],
+      "source_data_sheet": "F3j_Biofilm_OD595",
+      "note": "Averages four wells within each run, then summarizes four runs using SEM. Historical count vectors are retained only for the original numerical cross-check.",
+      "source_provenance": [
+        {
+          "original_path": "\u751f\u7269\u819c\u6570\u636e/combined_figure/plot_biofilm.py",
+          "sha256": "d33edaf8978d4d674c3e50b530f4b1b6b42d163e8e541706669f387999777cfb"
+        }
+      ],
+      "sha256": "eb3946a9fc18d68f6d069151db23512aadafef40407cf2913e7cfa65386353c1"
+    },
+    {
+      "panel": "3k",
+      "figure": 3,
+      "title": "Representative biofilm images",
+      "status": "original_images_missing",
+      "code": "Figure3/panel_3k.py",
+      "stage_path": null,
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [],
+      "r_packages": [],
+      "python_imports": [],
+      "source_data_sheet": "Non_tabular_manifest",
+      "note": "The assembled manuscript contains the representative biofilm photographs, but separate original photographs and assembly code were not located.",
+      "source_provenance": [],
+      "sha256": "bea4a9025182e1162abb92f7522fedeca5ffac367df968b57ec344377516b533"
+    },
+    {
+      "panel": "4a",
+      "figure": 4,
+      "title": "Experimental workflow",
+      "status": "plotting_code",
+      "code": "Figure4/panel_4a.py",
+      "stage_path": "Figure/Figure4a_workflow/build_figure4a.py",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "Figure/Figure4a_workflow/*.svg",
+          "name": "panel_4a.svg"
+        }
+      ],
+      "r_packages": [],
+      "python_imports": [
+        "html",
+        "math",
+        "pathlib"
+      ],
+      "source_data_sheet": "Non_tabular_manifest",
+      "note": "Editable experimental-design schematic. No numerical assay results are generated.",
+      "source_provenance": [
+        {
+          "original_path": "Figure/Figure4a_workflow/build_figure4a.py",
+          "sha256": "edfcd4ba25e2f516bc2ff980eb6f80cf461467d710c1e0ec73622ce142f13aac"
+        }
+      ],
+      "sha256": "61ba11b1a691616bb263af4bcb92698d68f1623532278dcb7533436c9633ac47"
+    },
+    {
+      "panel": "4b",
+      "figure": 4,
+      "title": "RNA-seq PCA",
+      "status": "plotting_code",
+      "code": "Figure4/panel_4b.R",
+      "stage_path": "RNAseq/replot_R/replot_PCA_volcano.R",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [
+        {
+          "original_path": "RNAseq/\u6e90\u7801/pgResult.csv",
+          "stage_path": "RNAseq/source/pgResult.csv",
+          "sha256": "8acb311ca89a1761ea2045078ef27f69d64b909ca66649d1ad9194e75355f1df"
+        },
+        {
+          "original_path": "RNAseq/\u6e90\u7801/pgGroup.txt",
+          "stage_path": "RNAseq/source/pgGroup.txt",
+          "sha256": "74950ade09f9b027d684fc98400d4b51e094f6480162faccc89d19b3510b1dcc"
+        },
+        {
+          "original_path": "RNAseq/\u6e90\u7801/control_treat.DESeq2.select.txt",
+          "stage_path": "RNAseq/source/control_treat.DESeq2.select.txt",
+          "sha256": "2e8ea55b99f592ac4e181e53b48ad64c936696958879946c551966d2a266b9fe"
+        }
+      ],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "RNAseq/replot_R/output/pdf/panel_4b.pdf",
+          "name": "panel_4b.pdf"
+        }
+      ],
+      "r_packages": [
+        "FactoMineR",
+        "ggplot2",
+        "grid",
+        "tools"
+      ],
+      "python_imports": [],
+      "source_data_sheet": "F4b_RNAseq_PCA",
+      "note": "PCA uses the original scaled raw-count convention and 90% t ellipses. Differential-expression calculations are excluded from this panel file.",
+      "source_provenance": [
+        {
+          "original_path": "RNAseq/replot_R/replot_PCA_volcano.R",
+          "sha256": "316ce7083143fd7603d03029cb9e08404899a189228018d7ef56b732f3f6d41d"
+        }
+      ],
+      "sha256": "b1d8de92184cacecaf18c758fc8ac01de66da48be501e3a83582d22ac6f39fd8"
+    },
+    {
+      "panel": "4c",
+      "figure": 4,
+      "title": "Differential expression",
+      "status": "plotting_code",
+      "code": "Figure4/panel_4c.R",
+      "stage_path": "RNAseq/replot_R/replot_PCA_volcano.R",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [
+        {
+          "original_path": "RNAseq/\u6e90\u7801/pgResult.csv",
+          "stage_path": "RNAseq/source/pgResult.csv",
+          "sha256": "8acb311ca89a1761ea2045078ef27f69d64b909ca66649d1ad9194e75355f1df"
+        },
+        {
+          "original_path": "RNAseq/\u6e90\u7801/pgGroup.txt",
+          "stage_path": "RNAseq/source/pgGroup.txt",
+          "sha256": "74950ade09f9b027d684fc98400d4b51e094f6480162faccc89d19b3510b1dcc"
+        },
+        {
+          "original_path": "RNAseq/\u6e90\u7801/control_treat.DESeq2.select.txt",
+          "stage_path": "RNAseq/source/control_treat.DESeq2.select.txt",
+          "sha256": "2e8ea55b99f592ac4e181e53b48ad64c936696958879946c551966d2a266b9fe"
+        }
+      ],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "RNAseq/replot_R/output/pdf/panel_4c.pdf",
+          "name": "panel_4c.pdf"
+        }
+      ],
+      "r_packages": [
+        "DESeq2",
+        "ggplot2",
+        "grid",
+        "scales",
+        "tools"
+      ],
+      "python_imports": [],
+      "source_data_sheet": "F4c_DESeq2",
+      "note": "The source uses adjusted P < 0.01 and abs(log2FC) > 0.25, unlike the manuscript legend. These settings are retained. PCA code is excluded from this panel file.",
+      "source_provenance": [
+        {
+          "original_path": "RNAseq/replot_R/replot_PCA_volcano.R",
+          "sha256": "316ce7083143fd7603d03029cb9e08404899a189228018d7ef56b732f3f6d41d"
+        }
+      ],
+      "sha256": "3a48727ee21d6e0ea5307590520df012959b9f79ab2d43a30b19c4792aca789f"
+    },
+    {
+      "panel": "4d",
+      "figure": 4,
+      "title": "Functional enrichment",
+      "status": "plotting_code",
+      "code": "Figure4/panel_4d.R",
+      "stage_path": "RNAseq/replot_R/plot_saved_enrichment.R",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [
+        {
+          "original_path": "RNAseq/\u6e90\u7801/pg\u7684KO\u901a\u8def\u5bcc\u96c6\u5206\u6790 - \u8bba\u6587.ipynb",
+          "stage_path": "RNAseq/source/pg_KO_enrichment.ipynb",
+          "sha256": "b7e7f7e08b7b1dfb05d243e65191ed29d6a90428b2aa91b4609ae00469f4b6e5"
+        },
+        {
+          "original_path": "RNAseq/\u6e90\u7801/pgGenomic.gtf",
+          "stage_path": "RNAseq/source/pgGenomic.gtf",
+          "sha256": "0a8d6e2ad5e154c0754b957eb2fe54ec9ec5a068551d3d5a4f0abaa4527eae58"
+        }
+      ],
+      "args": [],
+      "directories": [
+        "RNAseq/replot_R/output/pdf"
+      ],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "RNAseq/replot_R/output/pdf/RNAseq_enrichment_saved_results.pdf",
+          "name": "panel_4d.pdf"
+        }
+      ],
+      "r_packages": [
+        "ggplot2",
+        "ggtext",
+        "grid",
+        "jsonlite",
+        "rvest",
+        "xml2"
+      ],
+      "python_imports": [],
+      "source_data_sheet": "F4d_Enrichment",
+      "note": "Replots the 13 historical enrichment terms saved in the notebook. This is not a rerun of the newer enrichment analysis.",
+      "source_provenance": [
+        {
+          "original_path": "RNAseq/replot_R/plot_saved_enrichment.R",
+          "sha256": "6e95008c32e62a190aeec8c23e5b6b72aa49fafe4a09c796906b59095cc83630"
+        }
+      ],
+      "sha256": "f9f1da0d8b7724091922da535679a89e0cd3bd0733a4aa03eb87589c8c2d5341"
+    },
+    {
+      "panel": "4e",
+      "figure": 4,
+      "title": "T9SS expression heat map",
+      "status": "related_version",
+      "code": "Figure4/panel_4e.R",
+      "stage_path": "RNAseq/replot_R/heatmap_T9SS_expression.R",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [
+        {
+          "original_path": "RNAseq/\u6e90\u7801/pgResult.csv",
+          "stage_path": "RNAseq/source/pgResult.csv",
+          "sha256": "8acb311ca89a1761ea2045078ef27f69d64b909ca66649d1ad9194e75355f1df"
+        },
+        {
+          "original_path": "RNAseq/\u6e90\u7801/pgGroup.txt",
+          "stage_path": "RNAseq/source/pgGroup.txt",
+          "sha256": "74950ade09f9b027d684fc98400d4b51e094f6480162faccc89d19b3510b1dcc"
+        },
+        {
+          "original_path": "RNAseq/\u6e90\u7801/control_treat.DESeq2.select.txt",
+          "stage_path": "RNAseq/source/control_treat.DESeq2.select.txt",
+          "sha256": "2e8ea55b99f592ac4e181e53b48ad64c936696958879946c551966d2a266b9fe"
+        },
+        {
+          "original_path": "RNAseq/\u6e90\u7801/pgGenomic.gtf",
+          "stage_path": "RNAseq/source/pgGenomic.gtf",
+          "sha256": "0a8d6e2ad5e154c0754b957eb2fe54ec9ec5a068551d3d5a4f0abaa4527eae58"
+        },
+        {
+          "original_path": "RNAseq/replot_R/enrichment_current/enrichment_analysis.rds",
+          "stage_path": "RNAseq/replot_R/enrichment_current/enrichment_analysis.rds",
+          "sha256": "14aa24912189c08a0f46882dd9860e681593d810b35d0b580ccae396ade329f1"
+        },
+        {
+          "original_path": "RNAseq/replot_R/plot_objects.rds",
+          "stage_path": "RNAseq/replot_R/plot_objects.rds",
+          "sha256": "fdd4197aa4678e9b59fc90479a8a96f519bb6df9447c71dca1fe37375ff4eb19"
+        }
+      ],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "RNAseq/replot_R/T9SS_heatmap/output/pdf/RNAseq_T9SS_components_cargo_heatmap_square_recolored.pdf",
+          "name": "panel_4e.pdf"
+        }
+      ],
+      "r_packages": [
+        "DESeq2",
+        "grid"
+      ],
+      "python_imports": [],
+      "source_data_sheet": "F4e_T9SS_expression",
+      "note": "Related version only: the located code draws 24 genes; the manuscript displays 17. Final row-selection/layout code was not located.",
+      "source_provenance": [
+        {
+          "original_path": "RNAseq/replot_R/heatmap_T9SS_expression.R",
+          "sha256": "1d6ff6c035f65ebc6360176c86b772e304f3ad37c2b06824bb5bf0e76ba6b602"
+        }
+      ],
+      "sha256": "23bc5ee17c493b1bf2da499142d87adb2178949c2f531340ea0ea3072b04b69e"
+    },
+    {
+      "panel": "4f",
+      "figure": 4,
+      "title": "Proteolysis and RgpA ELISA",
+      "status": "plotting_code",
+      "code": "Figure4/panel_4f.R",
+      "stage_path": "assay_replot/replot_assays.R",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "assay_replot/output/pdf/assays_combined_raw.pdf",
+          "name": "panel_4f.pdf"
+        }
+      ],
+      "r_packages": [
+        "ggplot2",
+        "patchwork"
+      ],
+      "python_imports": [],
+      "source_data_sheet": "F4f_Assays",
+      "note": "Both assays belong to panel 4f. Values are encoded in the source script: raw fluorescence and raw ELISA OD450. The latter is an ELISA signal, not catalytic activity.",
+      "source_provenance": [
+        {
+          "original_path": "assay_replot/replot_assays.R",
+          "sha256": "3e9c01b99365b426ec39a41a3efeaca4ad0beec2a177fffcf3a0ce6ebd5c00e8"
+        }
+      ],
+      "sha256": "4b87579b82a5ac5cbc5c24e255b8c7cfca9e17a514ea2965813412c6aca47542"
+    },
+    {
+      "panel": "4g",
+      "figure": 4,
+      "title": "IL1B and TNFA qPCR",
+      "status": "plotting_code",
+      "code": "Figure4/panel_4g.R",
+      "stage_path": "qPCR/replot_Pg_IL1_TNFa.R",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [
+        {
+          "original_path": "qPCR/Fc_pg_delta.csv",
+          "stage_path": "qPCR/Fc_pg_delta.csv",
+          "sha256": "1fce2d6d44a90ce3b4ff83dfefd4f830690a866364e5b97194696bfdc72b4919"
+        }
+      ],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "qPCR/replot/output/pdf/Pg_IL1_TNFa_combined.pdf",
+          "name": "panel_4g.pdf"
+        }
+      ],
+      "r_packages": [
+        "ggplot2",
+        "patchwork"
+      ],
+      "python_imports": [],
+      "source_data_sheet": "F4g_Cytokine_qPCR",
+      "note": "Uses the recorded Fc column for WT exposure. No Ct normalization is recalculated.",
+      "source_provenance": [
+        {
+          "original_path": "qPCR/replot_Pg_IL1_TNFa.R",
+          "sha256": "71e3225375c3d8f879bf5d2e11996e45fd1375bdbe21a54cb6a6e84b7e3e4733"
+        }
+      ],
+      "sha256": "6035bfdbe3f2615c257662b4212263038af71e97f7ed73435aa85021aeb47905"
+    },
+    {
+      "panel": "4h",
+      "figure": 4,
+      "title": "PorU-Hst5 structural model",
+      "status": "related_version",
+      "code": "Figure4/panel_4h.py",
+      "stage_path": "docking_Hst5_PorU/catalytic_targeted/build_figure.py",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [
+        {
+          "original_path": "docking_Hst5_PorU/catalytic_targeted/rigid/summary.json",
+          "stage_path": "docking_Hst5_PorU/catalytic_targeted/rigid/summary.json",
+          "sha256": "9628ccda43dd89728a4b346909c1d4904343a8e84276f4616d756783496aef72"
+        },
+        {
+          "original_path": "docking_Hst5_PorU/catalytic_targeted/rigid/pose_audit.json",
+          "stage_path": "docking_Hst5_PorU/catalytic_targeted/rigid/pose_audit.json",
+          "sha256": "5fb0c235daa5a25547d14b09510fb4284063ad576d3caebc6781034df07c9f8a"
+        },
+        {
+          "original_path": "docking_Hst5_PorU/catalytic_targeted/figure/displayed_pose.json",
+          "stage_path": "docking_Hst5_PorU/catalytic_targeted/figure/displayed_pose.json",
+          "sha256": "2ff5c5c26bb6765ae112afa1ddf805f83d71c12053df392ecd522184aa68cb40"
+        },
+        {
+          "original_path": "docking_Hst5_PorU/catalytic_targeted/figure/nearest_atom_pairs.json",
+          "stage_path": "docking_Hst5_PorU/catalytic_targeted/figure/nearest_atom_pairs.json",
+          "sha256": "ef112c1fa683da5b6a88a64642a67d67581d6cde92e875fea6cf4c49f8b82ad4"
+        },
+        {
+          "original_path": "docking_Hst5_PorU/catalytic_targeted/figure/overview.png",
+          "stage_path": "docking_Hst5_PorU/catalytic_targeted/figure/overview.png",
+          "sha256": "1369007f707e9f54f314beb7aedfba82da50fbf737fb0455c5fbc5315320215f"
+        },
+        {
+          "original_path": "docking_Hst5_PorU/catalytic_targeted/figure/site_detail.png",
+          "stage_path": "docking_Hst5_PorU/catalytic_targeted/figure/site_detail.png",
+          "sha256": "30ad547eaa93e5752e8d1cd022d537ff598be633240fe394fea8e2389b008524"
+        }
+      ],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "docking_Hst5_PorU/catalytic_targeted/output/pdf/Hst5_PorU_catalytic_region.pdf",
+          "name": "panel_4h.pdf"
+        }
+      ],
+      "r_packages": [],
+      "python_imports": [
+        "base64",
+        "html",
+        "json",
+        "math",
+        "pathlib",
+        "reportlab"
+      ],
+      "source_data_sheet": "Non_tabular_manifest",
+      "note": "Related version only: assembles existing molecular renderings and docking-audit information. It does not rerun docking or recreate the upper T9SS/PorU cartoon.",
+      "source_provenance": [
+        {
+          "original_path": "docking_Hst5_PorU/catalytic_targeted/build_figure.py",
+          "sha256": "1fc085c8d8965469246233499c4905dd9162b512b2213504c20dc55e69905b5b"
+        }
+      ],
+      "sha256": "0cf3e73ee70d2fb81fc5347a6e115266551e98bcb7331695215bb1cb2be4d5d6"
+    },
+    {
+      "panel": "4i",
+      "figure": 4,
+      "title": "SPR binding analysis",
+      "status": "plotting_code",
+      "code": "Figure4/panel_4i.R",
+      "stage_path": "SPR/LZL/main.r",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [
+        {
+          "original_path": "SPR/LZL/0625.txt",
+          "stage_path": "SPR/LZL/0625.txt",
+          "sha256": "992d1900f8e9219a112189880db4f72ae08b538a7fa54a32a497b08e04e412e0"
+        },
+        {
+          "original_path": "SPR/LZL/0625 NIHE.txt",
+          "stage_path": "SPR/LZL/0625 NIHE.txt",
+          "sha256": "382235cbf0859f97e1ed3c6423aff512ee089e60f050445eec1e6742df9611c3"
+        }
+      ],
+      "args": [],
+      "directories": [],
+      "cwd": "SPR/LZL",
+      "outputs": [
+        {
+          "pattern": "SPR/LZL/SPR_sensorgram_TIME_RU.pdf",
+          "name": "panel_4i_sensorgram.pdf"
+        },
+        {
+          "pattern": "SPR/LZL/SPR_dose_response.pdf",
+          "name": "panel_4i_dose_response.pdf"
+        }
+      ],
+      "r_packages": [
+        "readr",
+        "scales",
+        "stringr",
+        "tidyverse"
+      ],
+      "python_imports": [],
+      "source_data_sheet": "F4i_SPR_sensorgrams; F4i_SPR_dose; F4i_SPR_fit",
+      "note": "Both the sensorgram and dose-response plots belong to panel 4i. The obsolete Windows working-directory command is removed; fit parameters are unchanged.",
+      "source_provenance": [
+        {
+          "original_path": "SPR/LZL/main.r",
+          "sha256": "d60829faed14d698288f83e1c814418df2eb9b384a7f0555a51147a6728e53e6"
+        }
+      ],
+      "sha256": "ba7b76a2a520bb6926308f215433c037b26b2f18707a2bb725fa59c53cbb5360"
+    },
+    {
+      "panel": "5a",
+      "figure": 5,
+      "title": "porU deletion workflow",
+      "status": "plotting_code",
+      "code": "Figure5/panel_5a.py",
+      "stage_path": "Figure/Figure5a_workflow/build_figure5a.py",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "Figure/Figure5a_workflow/output/pdf/Figure5a_porU_Hst5_workflow.pdf",
+          "name": "panel_5a.pdf"
+        }
+      ],
+      "r_packages": [],
+      "python_imports": [
+        "html",
+        "json",
+        "math",
+        "pathlib",
+        "reportlab"
+      ],
+      "source_data_sheet": "Non_tabular_manifest",
+      "note": "Editable experimental schematic. Generated documentation is in English.",
+      "source_provenance": [
+        {
+          "original_path": "Figure/Figure5a_workflow/build_figure5a.py",
+          "sha256": "7215c686bb5f3de5970f756165684d66f2f7fdd03cb8bc92cd34dc37d37449c8"
+        }
+      ],
+      "sha256": "ef61b3bee1722050eba0d99f324953a42deb244ffa3b2b136a618883e7d1ffad"
+    },
+    {
+      "panel": "5b",
+      "figure": 5,
+      "title": "Hst5 gel densitometry",
+      "status": "plotting_code",
+      "code": "Figure5/panel_5b.R",
+      "stage_path": "Hst5_degradation/WT_vs_delta/Hst5_curve_R/plot_Hst5_degradation.R",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [
+        {
+          "original_path": "\u4e94\u79cd\u7ec6\u83cc\u964d\u89e3Hst5\u5bf9\u6bd4/wt vs delta/pg.png",
+          "stage_path": "Hst5_degradation/WT_vs_delta/pg.png",
+          "sha256": "472af6be90dc49bf0c98df098001a9ca09368b8fda3eb9632ac45d82742a3e4d"
+        },
+        {
+          "original_path": "\u4e94\u79cd\u7ec6\u83cc\u964d\u89e3Hst5\u5bf9\u6bd4/wt vs delta/delta pg(1).png",
+          "stage_path": "Hst5_degradation/WT_vs_delta/delta_pg.png",
+          "sha256": "99109317562a90df4d77a3442de24720de6e6eeea1e0922543916fdd6f009f2e"
+        }
+      ],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "Hst5_degradation/WT_vs_delta/Hst5_curve_R/output/pdf/WT_delta_porU_Hst5_degradation.pdf",
+          "name": "panel_5b.pdf"
+        }
+      ],
+      "r_packages": [
+        "ggplot2",
+        "grid",
+        "jsonlite",
+        "png"
+      ],
+      "python_imports": [],
+      "source_data_sheet": "F5b_Hst5_degradation",
+      "note": "Single-image gel densitometry for each strain. No biological replicate error bars or statistical tests are added. ROI geometry and normalization are unchanged.",
+      "source_provenance": [
+        {
+          "original_path": "\u4e94\u79cd\u7ec6\u83cc\u964d\u89e3Hst5\u5bf9\u6bd4/wt vs delta/Hst5_curve_R/plot_Hst5_degradation.R",
+          "sha256": "ab64e97eea1aa6ab0684a691e1ac0314d664a7f2e7881eb79f1664c86f5f354e"
+        }
+      ],
+      "sha256": "7ee9f116db70550c02331e902d8ba4f95be89c65c483aa4bd2e0ac8dc57f5ba3"
+    },
+    {
+      "panel": "5c",
+      "figure": 5,
+      "title": "WT and delta_porU CFU growth",
+      "status": "plotting_code",
+      "code": "Figure5/panel_5c.R",
+      "stage_path": "Figure/Figure5_c_g_replot/replot_Figure5_c_g.R",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [
+        {
+          "original_path": "Hst5\u5bf9\u7ec6\u83cc\u751f\u957f\u4fc3\u8fdb\u5b9e\u9a8c/CFU\u83cc\u843d\u8ba1\u6570\u8bb0\u5f55.xlsx",
+          "stage_path": "Hst5_growth/CFU_counts_raw.xlsx",
+          "sha256": "81dcb533debb6274e2e36c23205db12cc76422b91806e76763de3ebb6eff2add"
+        }
+      ],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "Figure/Figure5_c_g_replot/output/pdf/panel_5c.pdf",
+          "name": "panel_5c.pdf"
+        }
+      ],
+      "r_packages": [
+        "ggplot2",
+        "jsonlite",
+        "patchwork",
+        "readxl"
+      ],
+      "python_imports": [],
+      "source_data_sheet": "F5c_CFU_growth; F5_Statistics",
+      "note": "Independent CFU panel extracted from the former c-g script. Uses the same three experimental blocks, SD and within-genotype Welch tests.",
+      "source_provenance": [
+        {
+          "original_path": "Figure/Figure5_c_g_replot/replot_Figure5_c_g.R",
+          "sha256": "8bc39bf8b4b6e51fe5f3a1f9f41812c7da0da6b631b1f692030670a52b94bbab"
+        }
+      ],
+      "sha256": "41b1b6b31dc9e31418ef84a5cb9d81d97dc146bc57ca05ee48c20d06ce1e46eb"
+    },
+    {
+      "panel": "5d",
+      "figure": 5,
+      "title": "WT and delta_porU proteolysis",
+      "status": "plotting_code",
+      "code": "Figure5/panel_5d.R",
+      "stage_path": "Figure/Figure5_c_g_replot/replot_Figure5_c_g.R",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "Figure/Figure5_c_g_replot/output/pdf/panel_5d.pdf",
+          "name": "panel_5d.pdf"
+        }
+      ],
+      "r_packages": [
+        "ggplot2",
+        "jsonlite",
+        "patchwork",
+        "readxl",
+        "scales"
+      ],
+      "python_imports": [],
+      "source_data_sheet": "F5d_Protease; F5_Statistics",
+      "note": "Combines the former WT panel d and mutant panel e into the current panel 5d. Uses the original RFU/normalizer values and SD; the RFU/mg unit remains unverified.",
+      "source_provenance": [
+        {
+          "original_path": "Figure/Figure5_c_g_replot/replot_Figure5_c_g.R",
+          "sha256": "8bc39bf8b4b6e51fe5f3a1f9f41812c7da0da6b631b1f692030670a52b94bbab"
+        }
+      ],
+      "sha256": "8bf03ec84aa3c49f5b773b2035ed56d51277d60532ea8a1161432782d52c1a4e"
+    },
+    {
+      "panel": "5e",
+      "figure": 5,
+      "title": "IL1B qPCR",
+      "status": "plotting_code",
+      "code": "Figure5/panel_5e.R",
+      "stage_path": "Figure/Figure5_c_g_replot/replot_Figure5_c_g.R",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [
+        {
+          "original_path": "qPCR/Fc_pg_delta.csv",
+          "stage_path": "qPCR/Fc_pg_delta.csv",
+          "sha256": "1fce2d6d44a90ce3b4ff83dfefd4f830690a866364e5b97194696bfdc72b4919"
+        }
+      ],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "Figure/Figure5_c_g_replot/output/pdf/panel_5e.pdf",
+          "name": "panel_5e.pdf"
+        }
+      ],
+      "r_packages": [
+        "ggplot2",
+        "jsonlite",
+        "patchwork",
+        "readxl"
+      ],
+      "python_imports": [],
+      "source_data_sheet": "F5ef_Cytokine_qPCR; F5_Statistics",
+      "note": "IL1B-only panel extracted from the former panel f. Current label is e. Original Fc values, Welch tests and +/-2 SD error bars are retained; the legend states SD.",
+      "source_provenance": [
+        {
+          "original_path": "Figure/Figure5_c_g_replot/replot_Figure5_c_g.R",
+          "sha256": "8bc39bf8b4b6e51fe5f3a1f9f41812c7da0da6b631b1f692030670a52b94bbab"
+        }
+      ],
+      "sha256": "40a3c9e1566ef4addd97beac5f3d5b7b0632fcffac7885c63bb51c44c24760ca"
+    },
+    {
+      "panel": "5f",
+      "figure": 5,
+      "title": "TNFA qPCR",
+      "status": "plotting_code",
+      "code": "Figure5/panel_5f.R",
+      "stage_path": "Figure/Figure5_c_g_replot/replot_Figure5_c_g.R",
+      "helpers": [],
+      "pre_steps": [],
+      "inputs": [
+        {
+          "original_path": "qPCR/Fc_pg_delta.csv",
+          "stage_path": "qPCR/Fc_pg_delta.csv",
+          "sha256": "1fce2d6d44a90ce3b4ff83dfefd4f830690a866364e5b97194696bfdc72b4919"
+        }
+      ],
+      "args": [],
+      "directories": [],
+      "cwd": ".",
+      "outputs": [
+        {
+          "pattern": "Figure/Figure5_c_g_replot/output/pdf/panel_5f.pdf",
+          "name": "panel_5f.pdf"
+        }
+      ],
+      "r_packages": [
+        "ggplot2",
+        "jsonlite",
+        "patchwork",
+        "readxl"
+      ],
+      "python_imports": [],
+      "source_data_sheet": "F5ef_Cytokine_qPCR; F5_Statistics",
+      "note": "TNFA-only panel extracted from the former panel g. Current label is f. Original Fc values, Welch tests and +/-2 SD error bars are retained; the legend states SD.",
+      "source_provenance": [
+        {
+          "original_path": "Figure/Figure5_c_g_replot/replot_Figure5_c_g.R",
+          "sha256": "8bc39bf8b4b6e51fe5f3a1f9f41812c7da0da6b631b1f692030670a52b94bbab"
+        }
+      ],
+      "sha256": "a5dcfddb7216df63824a9f44c6bace710b3749bdd55865858fca5f8bae7d3579"
+    }
+  ],
+  "helpers": {
+    "overview_primitives.py": {
+      "file": "shared/overview_primitives.py",
+      "stage_path": "Figure/Figure1a_overview/build_figure1a.py",
+      "original_path": "Figure/Figure1a_overview/build_figure1a.py",
+      "original_sha256": "362df2a1c08916600594de814d945a8188b0526b26230219a880c6444bbffba7",
+      "sha256": "362df2a1c08916600594de814d945a8188b0526b26230219a880c6444bbffba7"
+    },
+    "cluster_profiles.R": {
+      "file": "shared/cluster_profiles.R",
+      "stage_path": "Metagenomic/cluster_seven_timepoints.R",
+      "original_path": "Metagenomic/cluster_seven_timepoints.R",
+      "original_sha256": "8d09a29c6cae101f7f07676c8950c24eececb049dd9084ce8d8b65a42efb1615",
+      "sha256": "8d09a29c6cae101f7f07676c8950c24eececb049dd9084ce8d8b65a42efb1615"
+    },
+    "genus_palette.R": {
+      "file": "shared/genus_palette.R",
+      "stage_path": "16s/run_day1_day6_alpha_analysis.R",
+      "original_path": "16s/run_day1_day6_alpha_analysis.R",
+      "original_sha256": "7d98f09e9fff17963d7a7d920df91ef974e5bed92d766e9b54c72b26997698d2",
+      "sha256": "8f1e9004998126259d1dda3f066a3e060edde2a89ecbb6c36ae09a9f8c7acb2b"
+    },
+    "biofilm_reference_values.R": {
+      "file": "shared/biofilm_reference_values.R",
+      "stage_path": "Biofilm/main.r",
+      "original_path": "\u751f\u7269\u819c\u6570\u636e/main.r",
+      "original_sha256": "d2d6604edaa384352737735fc5f56bb0a8903d31d3dfd352cf6a76b6231454ac",
+      "sha256": "9f7fdaa9210dc4b9e05718488bad39d8843c5aa0ac2bbb85c29a5e599fef0683"
+    }
+  },
+  "references": [
+    {
+      "path": "Manuscript_Saliva_Zhangjx_2026/zhangjx_1214_clear.docx",
+      "sha256": "dcdea0093f63e0a9b708b0098f7e2eb401ca577e0c56a2c9eb4e0d31741728bc",
+      "bytes": 2938904
+    },
+    {
+      "path": "Manuscript_Saliva_Zhangjx_2026/Source_Data_Figures_1_5.xlsx",
+      "sha256": "3bd25fe08f4f9947841262ec45a88b308dc5f595b17c153efa5efa46274aadb1",
+      "bytes": 1582699
+    },
+    {
+      "path": "Manuscript_Saliva_Zhangjx_2026/Figure/Figure_1.png",
+      "sha256": "9646f7c59e00169fae13f6b5bc4dc74735d5f6fc3f395037fabbb7d724b97322",
+      "bytes": 1303307
+    },
+    {
+      "path": "Manuscript_Saliva_Zhangjx_2026/Figure/Figure_1.ai",
+      "sha256": "34eb3c75f1c15602eaf120635a434558ad87e06c73f0776297a6c6fe4ffb3f51",
+      "bytes": 4043278
+    },
+    {
+      "path": "Manuscript_Saliva_Zhangjx_2026/Figure/Figure_2.png",
+      "sha256": "93e65f9ac73f7f4d4cf50e8864bb8bb30a5b8dd549ad22b1bfbf0d8698f33fa5",
+      "bytes": 1539666
+    },
+    {
+      "path": "Manuscript_Saliva_Zhangjx_2026/Figure/Figure_2.ai",
+      "sha256": "f4885b5ba7ba7c5c0109c3f798b355524ea384eefcee1b73e8c95e79a5ae316b",
+      "bytes": 3161240
+    },
+    {
+      "path": "Manuscript_Saliva_Zhangjx_2026/Figure/Figure_3.png",
+      "sha256": "0a377f1fbde1e5bf1366629005a2d48037c2d9d989509c9955fc0fd103a396fc",
+      "bytes": 1325287
+    },
+    {
+      "path": "Manuscript_Saliva_Zhangjx_2026/Figure/Figure_3.ai",
+      "sha256": "5b42fdb09cf4da4af8c64b17c30adf7922bcf74e5a63fb476afc293a0e614d11",
+      "bytes": 4164407
+    },
+    {
+      "path": "Manuscript_Saliva_Zhangjx_2026/Figure/Figure_4.png",
+      "sha256": "d85d174f51606af2beddafd00d13d376d124655c03c4bee1a418322500b83e5a",
+      "bytes": 1098702
+    },
+    {
+      "path": "Manuscript_Saliva_Zhangjx_2026/Figure/Figure_4.ai",
+      "sha256": "fabce7de458c56519a272d279a42c156571bdc5c7cf6701d7424ded14ea528c3",
+      "bytes": 11311787
+    },
+    {
+      "path": "Manuscript_Saliva_Zhangjx_2026/Figure/Figure_5.png",
+      "sha256": "fa044f50075296a0fc1b468599b1efc374f2afd7007593b0cd9c3723d1a2d95c",
+      "bytes": 411963
+    },
+    {
+      "path": "Manuscript_Saliva_Zhangjx_2026/Figure/Figure_5.ai",
+      "sha256": "15d53632db57d298ccd61b0fc2f56d7c55a481a8a9cc8b495e810ab269ede036",
+      "bytes": 904568
+    }
+  ]
+}
