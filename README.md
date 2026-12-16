@@ -69,14 +69,3 @@ The 42 panel files have different levels of source availability:
 For panel 2c, the available LEfSe selection differs from the final displayed subset. Panel 4e's located heat-map code draws 24 genes, whereas the manuscript displays 17. Panel 4h provides related molecular-image assembly code rather than the complete manuscript schematic.
 
 Some retained analysis settings also differ from manuscript legends, including PCoA ellipse levels, differential-expression thresholds, and error-bar definitions. Panel-specific details are recorded in `panel_index.tsv` and `manifest.json`. Final Illustrator assembly is not reproduced automatically.
-
-## Validation
-
-The current panel-based edition was checked against the available local source files:
-
-- All **42 panel files and 4 shared helpers** passed syntax checks.
-- **20 selected panel entries** executed successfully.
-- **28 data and statistical comparisons** passed, covering fitted trends, expression and enrichment results, heat-map values, and Figure 5 measurements and tests.
-- Original manuscript files, figures, registered inputs, and analysis scripts remained unchanged.
-
-Detailed results are available in [validation_report.json](validation_report.json). These are recorded checks from the local source project; the referenced run folders and source datasets are not included in this code repository. Execution was not tested for every panel, and RDKit was absent from the checked Python environment. Successful checks establish the stated code and data comparisons; they do not establish exact reproduction of every finished manuscript figure.
